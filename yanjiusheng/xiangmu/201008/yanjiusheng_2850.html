@@ -1,0 +1,275 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>双向振动三轴试验的调整与实现-科研项目-土木研究生-一起学土木网</title>
+<meta http-equiv=Content-Type content="text/html; charset=gb2312">
+<meta name=Keywords content="圆柱扭剪异" />
+<meta name=Description content="" />
+<link href="/skin/chinaz/style.css" type=text/css rel=stylesheet>
+<script src="/skin/chinaz/js.js" type=text/javascript></script>
+<meta content="MSHTML 6.00.2900.5512" name=GENERATOR>
+<script language="JavaScript" type="text/JavaScript">
+   function Check()
+   {  
+    if (document.form1.Name.value=="")
+    {     
+     alert("请输入昵称！");
+     document.form1.Name.focus(); 
+     return false;   
+    }   
+    if (document.form1.Content.value=="")
+    {    
+     alert("请输入评论内容！"); 
+     document.form1.Content.focus(); 
+     return false;   
+    }  
+    return true; 
+   }
+   </script>
+<script language="JavaScript">
+<!--
+//改变图片大小
+function resizepic(thispic)
+{
+  return true;
+}
+//无级缩放图片大小
+function bbimg(o)
+{
+  return true;
+}
+-->
+</script>
+<script src="/JS/prototype.js"></script>
+<script src="/JS/scriptaculous.js"></script>
+<script src="/JS/checklogin.js"></script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/m.js"></script>
+</head>
+
+<body>
+<div class=container>
+<div class="clearfix header">
+<div class=topnav><span style="float:left;">
+  <a href="/sheji/ShowClass.asp?classID=1">论文指导</a>|<a href="/sheji/ShowClass.asp?classID=2">论文范例</a>|<a href="/kaoyan/ShowClass.asp?classID=3">高校导航</a>|<a href="/zige/ShowClass.asp?classID=4">结构师</a>|<a href="/zige/ShowClass.asp?classID=5">建造师</a>|<a href="/kaoyan/ShowClass.asp?classID=6">大家名师</a>|<a href="/benke/ShowClass.asp?classID=7">建筑装饰</a>|<a href="/benke/ShowClass.asp?classID=8">土木外语</a>|<a href="/benke/ShowClass.asp?classID=9">土木力学</a>|<a href="/benke/ShowClass.asp?classID=10">土木专业课</a>|<a href="/benke/ShowClass.asp?classID=11">土木指导</a>|<a href="/yanjiusheng/ShowClass.asp?classID=12">研究方法</a>|<a href="/zige/ShowClass.asp?classID=13">监理师</a>|<a href="/jiuye/ShowClass.asp?classID=14">企业介绍</a>|<a href="/news/ShowClass.asp?classID=15">前沿资讯</a>|<a href="/zige/ShowClass.asp?classID=16">岩土师</a>|<a href="/yanjiusheng/ShowClass.asp?classID=17">科研项目</a>|<a href="/xiazai/ShowClass.asp?classID=18">图纸下载</a>|<a href="/tupian/ShowClass.asp?classID=19">图片资料</a>|<a href="/xiazai/ShowClass.asp?classID=20">论文下载</a>|</span>
+</div>
+<div class=brand>
+<h1 class=site-name>http://www.17xtm.com- 一起学土木网</h1><a class=site-logo title="一起学土木网" 
+href="http://www.17xtm.com" rel=home><img src='/images/logo.gif' width='165' height='60' border='0' /></a> </div>
+<div class=ad-banner><iframe id="baiduSpFrame" border="0" vspace="0" hspace="0" marginWidth="0" marginHeight="0" frameSpacing="0" frameBorder="0" scrolling="no" width="468" height="60" src="http://spcode.baidu.com/spcode/spstyle/style2098.jsp?tn=jiexi360_sp&ctn=0&styleid=2098"></iframe></div>
+<div class=ad-text>
+<!-- 广告位：logo右250*60 -->
+<script type="text/javascript" >BAIDU_CLB_SLOT_ID = "144463";</script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/o.js"></script>
+</div></div>
+<div class=nav>
+<div class=navinner>
+<ul class=navlist>
+   <li><a href="/">首页</a> </li>
+  <li><a id=nav_1 onMouseOver="showMenu('nav_1','subnav1')" 
+  href="/news/">行业动态</a> 
+  <div class="subnav disable" id=subnav1>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/news/ShowClass.asp?ClassID=15">行业资讯</a> | <a href="/news/ShowClass.asp?ClassID=33">考研信息</a> | <a href="/news/ShowClass.asp?ClassID=2">政策法规</a> | <a href="/news/ShowClass.asp?ClassID=2">就业信息</a> </span></p></div></li>
+  <li><a id=nav_2 onMouseOver="showMenu('nav_2','subnav2')" 
+  href="/benke/">本科土木</a> 
+  <div class="subnav disable" id=subnav2>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> | <a href="/benke/ShowClass.asp?ClassID=8">土木外语</a> | <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> |  <a href="/benke/ShowClass.asp?ClassID=9">土木力学</a> | <a href="/benke/ShowClass.asp?ClassID=10">土木专业课</a> | <a href="/benke/ShowClass.asp?ClassID=11">土木指导</a>
+  </span></p></div></li>
+  <li><a id=nav_3 onMouseOver="showMenu('nav_3','subnav3')" 
+  href="/sheji/">毕业设计</a> 
+  <div class="subnav disable" id=subnav3>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/sheji/ShowClass.asp?ClassID=1">论文指导</a> | <a href="/sheji/ShowClass.asp?ClassID=2">论文范例</a> | <a href="/xiazai/ShowClass.asp?ClassID=20">论文下载</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a> | <a href="http://www.jiexi360.cn/sheji.htm">毕业设计</a> | <a href="/">论文检索</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a></span></p></div></li>
+  <li><a id=nav_4 onMouseOver="showMenu('nav_4','subnav4')" 
+  href="/kaoyan/">土木考研</a> 
+  <div class="subnav disable" id=subnav4>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/kaoyan/ShowClass.asp?ClassID=20">高校导航</a> | <a href="/kaoyan/ShowClass.asp?ClassID=22">大家名师</a> | <a href="/xiazai/ShowClass.asp?ClassID=18">图纸下载</a> |  <a href="/tupian/">工程图片</a> | <a href="/kaoyan/ShowClass.asp?ClassID=20">注册考试</a>
+  </span></p></div></li>
+  <li><a id=nav_5 onMouseOver="showMenu('nav_5','subnav5')" 
+  href="/yanjiusheng/">土木研究生</a> 
+  <div class="subnav disable" id=subnav5>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/yanjiusheng/ShowClass.asp?ClassID=18">研究方法</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=19">科研项目</a> | <a href="http://gqm.jiexi360.cn">优秀团队</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=32">医学答案</a> 
+  </span></p></div></li>
+  <li><a id=nav_6 onMouseOver="showMenu('nav_6','subnav6')" 
+  href="/zige/">资格考试</a> 
+  <div class="subnav disable" id=subnav6>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/zige/ShowClass.asp?ClassID=4">结构师</a> | <a href="/zige/ShowClass.asp?ClassID=5">建造师</a> |<a href="/zige/ShowClass.asp?ClassID=13">监理师</a> | <a href="/zige/ShowClass.asp?ClassID=16">岩土师</a> 
+  </span></p></div></li>
+  <li><a id=nav_7 onMouseOver="showMenu('nav_7','subnav7')" 
+  href="/jiuye/">就业信息</a> 
+  <div class="subnav disable" id=subnav7>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/jiuye/ShowClass.asp?ClassID=17">企业介绍</a> | <a href="/jiuye/ShowClass.asp?ClassID=24">理科资料</a> | <a href="/zige/ShowClass.asp?ClassID=25">文科资料</a> | <a href="/zige/ShowClass.asp?ClassID=27">医学资料</a>  
+  </span></p></div></li></ul></div></div>
+<div class="note"><span><a href="/user/user_login.asp"><img src="/skin/chinaz/td_icon.gif" align="absbottom" /> 会员登录</a>  
+  <a href="/reg/User_Reg.asp"><img src="/skin/chinaz/tg_icon.gif" align="absbottom"/> 会员注册</a></span>
+  <b>网站资讯通告:</b><tr>
+                  <td class=showa width=280 background=/Skin/Ocean/Announce_02.jpg>
+                  <MARQUEE onmouseover=this.stop() onmouseout=this.start() scrollAmount=1 scrollDelay=4 width=430 align="left"><p>&nbsp;&nbsp;没有公告</p></MARQUEE></td>
+                </tr>
+
+ </div>
+<div class="clearfix wrap layout-cols2">
+<div class=col1>
+<div id=news>
+<h1>双向振动三轴试验的调整与实现</h1><script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-20 */
+google_ad_slot = "9999042893";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<div class=times>作者：<a href='/ShowAuthor.asp?ChannelID=1004&AuthorName=黄 　 博' title='黄 　 博'>黄&nbsp;　&nbsp;博</a>&nbsp;&nbsp;&nbsp;&nbsp;教程来源：<a href='/ShowCopyFrom.asp?ChannelID=1004&SourceName=转载'>转载</a>&nbsp;&nbsp;&nbsp;&nbsp;点击数：<script language='javascript' src='/yanjiusheng/GetHits.asp?ArticleID=2850'></script>&nbsp;&nbsp;&nbsp;&nbsp;更新时间：2010-8-20<a href="javascript:window.open('http://shuqian.qq.com/post?from=3&jumpback=2&noui=1&uri='+encodeURIComponent(document.location.href)+'&title='+encodeURIComponent(document.title),'','width=930,height=570,left=50,top=50,toolbar=no,menubar=no,location=no,scrollbars=yes,status=yes,resizable=yes');void(0)" style="text-decoration:none;color:#155da5;display:block;background:url('http://shuqian.qq.com/img/add.gif') no-repeat 0px 0px;height:23px;width:116px;padding:2px 2px 0px 20px;font-size:12px;">收藏到QQ书签</a></div>
+<div class=content id=textbody>
+<table><tr> 
+    <td height="300" colspan="2" valign="top" id="fontzoom" style="word-break:break-all;Width:fixed"><table border="0" align="left" cellpadding="10" cellspacing="0">
+      <tr>
+        <td><script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+      </tr>
+    </table>
+      摘 　 要 ：本文在简单阐述单向动三轴与双向动三轴差异的基础上 ，首先回顾了双向动三轴研究的基本状况 。 由于 <BR>地震应力是轴向与径向荷载共同作用的结果 ，因此可用双向动三轴进行试验研究 ，而由于双向动三轴仪器 <BR>在应用上极不广泛 ，包括 Seed［１］在内的学者则认为用单向动三轴代替双向动三轴也可近似模拟该种地震 <BR>应力 ，但由于双向动三轴试验较少得到开展 ，因此前人的这种观点尚未得到试验验证 。 本文即在此背景 <BR>下 ，重点介绍了浙江大学岩土所引进的双向动三轴仪 ，并在对该仪器性能的深入了解基础上 ，对其进行荷 <BR>载幅值设计以及相位差调整 ，从而实现了双向动三轴 。 试验结果表明 ，对轴向荷载幅值的合理设计以及对 <BR>轴向与径向振动相位差的调整较好地实现了双向动三轴试验 ，使得实际的应力路径与设计的应力路径符 <BR>合良好 ；而这种相位差的调整只对初始孔压略有波动 ，对总体孔压发展趋势以及变形发展均不造成影响 ， <BR>即对该试验仪器的调整方法是合理的 ，其对试验结果的影响可以忽略不计 。 <BR>关键词 ：双向动三轴 ；相位差 ；轴向振动 ；径向振动 <BR>1 　 引 　 言 <BR>动三轴仪是目前测试土体动力特性最常用的室内仪器 。 室内动三轴按施加荷载方式不同 ，可 <BR>分为单向动三轴仪与双向动三轴仪 。 顾名思义 ，单向动三轴只能对试样施加单向循环加载 ，即轴向 <BR>加载 ；而双向动三轴除了可以在轴向循环加载 ，同时径向也可施加动荷 。 <BR>Seed 和 Peacock［１ ］评述了采用动单剪仪和双向动三轴仪测试土体液化特性时土单元体的受力 <BR>状态 、动强度表示方法 、及其在评估现场土体液化势时的修正系数等 。 同年 ，Seed 和 Idriss［３ ］ 更为 <BR>详细地论述了采用室内试验结果评估地震作用下现场土体液化势的简化方法 ，这一方法 ，至今仍被 <BR>广泛应用 。 其中 ，将地震荷载对土体的作用简化为垂直力不变条件下的规则的往返水平剪应力作 <BR>用已成为一种共识 。 这种应力作用 ，在动三轴仪上可用均压固结时试样 ４５°斜面上的应力来模拟 。 <BR>此时如采用双向激振 ，在轴向与径向施加相同幅值 、频率而相位差相差 １８０°的荷载 ，就可以在试样 <BR>４５°斜面上形成法向应力不变 ，剪应力往复变化的单元应力 ，从而较好地模拟地震作用 。 但为方便 <BR>起见 ，在实际应用中常采用单向动三轴代替双向动三轴模拟地震作用 。 此时 ，虽然在试样 ４５°斜面 <BR>上仍能形成往复作用的剪应力 ，但该斜面上的法向应力在 σc － σd <BR>２ — σc ＋ σd <BR>２ 范围内变化 。 因此 ，理 <BR>论上双向激振比单向激振的模拟效果更好 。 但是 ，由于双向动三轴仪难以精确控制荷载振幅和相 <BR>位差［７ － ８ ］ ，造成设计荷载与实际荷载的误差很大 ，因此应用不广泛 ；通常的室内试验中多用单向动 <BR>三轴来作为代替 ，近似认为二者在模拟地震应力对砂土动力特性的影响上是等效的［２ ］ 。 <BR>本文在 GDS 公司研制的双向动三轴试验系统基础上 ，通过对轴向与径向荷载的准确控制 ，以 <BR>及对二者相位差的合理调整 ，较好地实现了双向振动条件下地震荷载的模拟 ，为进一步对比单向 、 <BR>双向振动条件对土体动力特性的影响作了一些有意义地探索和研究 。 <BR>· １３４ · 土工测试新技术 ——— 第 ２５ 届全国土工测试学术研讨会论文集 <BR>倡 国家自然科学基金资助项目（５０７０８０９５ ） ，国家重点基础研究发展计划 （２００７CB７１４２０３ ，２００７CB７１４００１）资助 。<BR>2 　 双向动三轴仪及试验的研究现状 <BR>对土体动力特性的室内试验研究绝大部分建立在单向动三轴试验基础上 ，但近年来 ，随着自动 <BR>化和控制技术的提高 ，可以模拟多种复杂应力状态和加载路径的新型动力试验设备得到了更广泛 <BR>地应用［９ － １３］ ，为建立不同动力模式下土体动本构模型提供了依据 。 可相比而言 ，双向振动条件下 <BR>的相关报道仍然少见 。 <BR>Schroeder［４ ］认为地震中 P 波对土体的作用可简化为在竖向和水平方向上往复作用的正应力 ， <BR>并设计了一种可在轴向与径向施加不同幅值动应力的三轴仪 。 通过调整加载活塞横截面积 ，固定 <BR>轴向荷载不变 ，仅施加循环变化的径向动应力 ，即压力室内循环水压力 ，即可在轴向使试样承受大 <BR>小为 Δσ１ ＝ Δσ３ （１ － A r ／As ） 的动应力 ，其中 ，As 为试样横截面积 ，Ar 为试样与加载活塞的接触面 <BR>积 。 该种实现双向振动的试验方法与普遍意义上的双向激振相比还存在较大局限性 。 首先 ，轴向 <BR>和径向荷载均由循环水压力施加 ，因而轴 、径向荷载间不存在相位差 ，即无法保证轴向与径向荷载 <BR>按不同的初始相位施加 ；其次 ，只施加到试样一部分面积的水压力能否按平均到整个面积上计算是 <BR>值得质疑的 。 再由于地震 P 波的模拟研究较少 ，一直以来这种试验方法没有得到广泛采用 。 <BR>国内关于双向振动的研究 ，主要是指轴向振动与环向扭剪的共同作用 ，而非轴向和径向的共同 <BR>振动［５ ］ 。 刘保健［７ ］ 、周加林［８ ］均提出了对实测双向振动三轴试验结果进行三角函数变换 ，从而消除 <BR>实测的动应力值与施加值之间相位和幅值差异引起的误差 。 孟丽凡［９ ］介绍了一种新型微机控制的 <BR>多功能动静三轴仪试验系统 ，提及该仪器可以实现垂直轴向振动与垂直径向振动的耦合试验 。 然 <BR>而 ，以上的研究均未给出关于双向振动的试验成果 。 <BR>陈存礼和谢定义［６ ］为研究球应力往返作用下饱和砂土的变形特性 ，进行了固结排水条件下轴 <BR></p><p align='center'><b><font color='red'>[1]</font>&nbsp;<a href='/yanjiusheng/xiangmu/201008/yanjiusheng_2850_2.html'>[2]</a>&nbsp;<a href='/yanjiusheng/xiangmu/201008/yanjiusheng_2850_3.html'>[3]</a>&nbsp;<a href='/yanjiusheng/xiangmu/201008/yanjiusheng_2850_2.html'>下一页</a> </b></p> <script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x60, 创建于 09-10-20 */
+google_ad_slot = "4098663344";
+google_ad_width = 468;
+google_ad_height = 60;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<center><embed src='' quality='high' width='480' height='400' align='middle' allowScriptAccess='sameDomain' type='application/x-shockwave-flash'></embed></br></center></td> 
+  </tr> 
+</table></div>
+<div class=text_tag>
+<h5>Tags：<b>圆柱扭剪异</b> &nbsp; 
+</h5><span>责任编辑：jiexi360</span> 
+</div><script>
+document.body.oncopy = function () { setTimeout( function () { var text = clipboardData.getData("text"); if (text) { text = text + "\r\n本篇文章来源于 一起学土木网 转载请以链接形式注明出处 网址："+location.href; clipboardData.setData("text", text); } }, 100 ) }
+</script>
+<div class=xg>
+<li>上一篇教程： <a class='LinkPrevArticle' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2849.html' title='文章标题：浙大空心圆柱扭剪仪功能介绍及动态加荷能力研究
+作&nbsp;&nbsp;&nbsp;&nbsp;者：陈云敏
+更新时间：2010-8-20 19:33:58'>浙大空心圆柱扭剪仪功能介绍及动态加荷能力研究</a></li><li>下一篇教程： <a class='LinkNextArticle' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2851.html' title='文章标题：侧向布置弯曲元剪切波速测量初步研究
+作&nbsp;&nbsp;&nbsp;&nbsp;者：周燕国
+更新时间：2010-8-20 19:39:16'>侧向布置弯曲元剪切波速测量初步研究</a></li></div>
+<div class=box_xg>
+<div class=title_xg>相关教程列表</div>
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-31 */
+google_ad_slot = "6133111901";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+ </br> <a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2851.html' title='文章标题：侧向布置弯曲元剪切波速测量初步研究
+作&nbsp;&nbsp;&nbsp;&nbsp;者：周燕国
+更新时间：2010-8-20 19:39:16' target="_self">侧向布置弯曲元剪切波速测量初步研究</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2849.html' title='文章标题：浙大空心圆柱扭剪仪功能介绍及动态加荷能力研究
+作&nbsp;&nbsp;&nbsp;&nbsp;者：陈云敏
+更新时间：2010-8-20 19:33:58' target="_self">浙大空心圆柱扭剪仪功能介绍及动态加荷能力研究</a><br></div>
+<form name=form1 onSubmit="return Check();" action=/yanjiusheng/Comment.asp method=post><script src="/check.asp"></script>
+<div id=plshow><span class=float_right>请文明参与讨论，禁止漫骂攻击。</span> 昵称：<input name='Name' type='text' id='Name' size='10' maxlength='20' value='' />（<a 
+href="/reg/User_Reg.asp" 
+target=_blank><u>注册</u></a>&nbsp;&nbsp;<a 
+href="/user/User_login.asp" 
+target=_blank><u>登录</u></a>）  <input id=Action type=hidden value=Save name=Action> 
+  <input id=ArticleID type=hidden value="2850" name=ArticleID> 
+  <input type=submit value=" 评 论 " name=Submit> 
+<div class=bor><textarea id=Content name=Content rows=5 cols=94></textarea> 
+</div></div></form>
+<div class=pl>
+<div class=pl_title> <span><b><font id="fedcount" name='fedcount'></font> </b><a href="/yanjiusheng/Comment.asp?ArticleID=2850&Action=ShowAll" 
+target=_blank>[ 查看全部 ] </a></span>网友评论</div><span 
+id=fedbk name="fedbk"><script language="javascript" src="/yanjiusheng/Comment.asp?Action=JS&CommentNum=10&ArticleID=2850"></script></span></div></div></div>
+<div class=col2>
+<div class="right_box right_bot">
+<div class=right_title>推荐教程</div>
+<ul>
+  <li>· <a href="/yanjiusheng/xiangmu/201110/yanjiusheng_559.html" 
+  target=_blank>科&nbsp;技&nbsp;项&nbsp;目卵石地层对土压平衡盾构施工…</a></li></ul></div>
+<div class=right_bot>
+<script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+<div class="right_box right_bot">
+<div class=right_title>热门教程</div>
+<ul><li>此栏目下没有热点教程</li>
+  </li></ul></div>
+<div class=right_bot>
+<script type="text/javascript">BAIDU_CLB_fillSlot("137824");</script>
+<script type="text/javascript">
+alimama_pid="mm_12668604_2384035_9857774";
+alimama_titlecolor="0000FF";
+alimama_descolor ="000000";
+alimama_bgcolor="FFFFFF";
+alimama_bordercolor="E6E6E6";
+alimama_linkcolor="008000";
+alimama_bottomcolor="FFFFFF";
+alimama_anglesize="0";
+alimama_bgpic="0";
+alimama_icon="0";
+alimama_sizecode="34";
+alimama_width=250;
+alimama_height=250;
+alimama_type=2;
+</script>
+<script src="http://a.alimama.cn/inf.js" type="text/javascript"></script>
+</div>
+
+<div class=right_bot><script language='javascript' src='/AD/201003/14.js'></script></div></div></div>
+<script language='javascript' src='/AD/201003/15.js'></script>
+<div class=sitemap><a href="/us.html">关于我们</a> - <a 
+href="/contact.html">联系我们</a> - <a 
+href="/ad.html">广告服务</a> - <a 
+href="/link.html">友情链接</a> - <a 
+href="/sitemap.html">网站地图</a> - <a 
+href="/copyright.html">版权声明</a> - <a 
+href="/job.html">人才招聘</a> - <a 
+href="/Admin/Admin_Index.asp" target="blank">广告信息</a> </div>
+<div class=footer>
+<div class=copyright>
+<p>Copyright &copy; 2008 - 2012  <a href="http://www.17xtm.com" target="new"><font face="Verdana, Arial, Helvetica, sans-serif"><b>学土木网</b></font></a>鲁ICP备09011851号-2</br>声明：本站部分内容来自网络，如侵犯您版权，请与本站联系，即行删除。<br>土木工程学习交流QQ群:19215873<script type="text/javascript">
+var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Faffc8ee8d661f7aec32bf19f7efcccdb' type='text/javascript'%3E%3C/script%3E"));
+</script></p></div></div></div>
+</body>
+</html>

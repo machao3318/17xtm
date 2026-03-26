@@ -1,0 +1,1 @@
+document.write("<table border='0' cellpadding='0' cellspacing='2'><tr><td valign='top' nowrap>°æ<a class='LinkNavigation' href='/jiuye/ShowClass.asp?ClassID=14' title='' target='_self'>∆Û“µΩÈ…‹</a>°ø</td><td valign='top'></td></tr><tr></tr></table>");

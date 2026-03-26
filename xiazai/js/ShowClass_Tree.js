@@ -1,0 +1,1 @@
+document.write("<img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/xiazai/ShowClass.asp?ClassID=18' title='' target='_top'><b>图纸下载</b></a><br><img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/xiazai/ShowClass.asp?ClassID=20' title='' target='_top'><b>论文下载</b></a><br>");

@@ -1,0 +1,1 @@
+document.write("<option value='1'>论文指导</option><option value='2'>论文范例</option>");

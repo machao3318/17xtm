@@ -1,0 +1,1 @@
+document.write("<img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/yanjiusheng/ShowClass.asp?ClassID=12' title='' target='_top'><b>研究方法</b></a><br><img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/yanjiusheng/ShowClass.asp?ClassID=17' title='' target='_top'><b>科研项目</b></a><br>");

@@ -1,0 +1,345 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>{$PageTitle}</title>
+<meta http-equiv=Content-Type content="text/html; charset=gb2312">
+<meta content=教材答案,课后习题答案,习题,习题答案网,考试答案,考研试题 name=Keywords>
+<meta content=为大学生提供习题资料与习题答案考研资讯与真题材料 name=Description>
+<link href="{$InstallDir}skin/chinaz/style.css" type=text/css rel=stylesheet>
+<script src="{$InstallDir}skin/chinaz/js.js" 
+type=text/javascript></script>
+<link href="file:///I|/chinazv09style.css" rel="stylesheet" type="text/css" />
+<link href="style.css" rel="stylesheet" type="text/css" />
+<link href="index.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+{$MY_首页头部}
+<div class="clearfix wrap layout-cols3">
+<div class=col1>
+<div class=ad-loop>
+ <!--{$GetSlidePicArticle(0,0,false,0,4,false,false,30,1,208,150,30,5000,-1)}-->
+</div></div>
+<div class=search>
+<!-- SiteSearch Google -->
+<form method="get" action="http://www.google.cn/custom" target="google_window">
+<table border="0" bgcolor="#ffffff">
+<tr><td nowrap="nowrap" valign="top" align="left" height="32">
+
+</td>
+<td nowrap="nowrap">
+<input type="hidden" name="domains" value="jiexi360.cn"></input>
+<label for="sbi" style="display: none">输入您的搜索字词</label>
+<input type="text" name="q" size="48" maxlength="255" value="" id="sbi"></input>
+<label for="sbb" style="display: none">提交搜索表单</label>
+<input type="submit" name="sa" value="Google 搜索" id="sbb"></input>
+</td></tr>
+<tr>
+<td>&nbsp;</td>
+<td nowrap="nowrap">
+<table>
+<tr>
+<td style='white-space: nowrap;'>
+<input type="radio" name="sitesearch" value="" checked id="ss0"></input>
+<label for="ss0" title="搜索网络"><font size="-1" color="#000000">Web</font></label></td>
+<td style='white-space: nowrap;'>
+<input type="radio" name="sitesearch" value="jiexi360.cn" id="ss1"></input>
+<label for="ss1" title="搜索 jiexi360.cn"><font size="-1" color="#000000">jiexi360.cn</font></label></td>
+</tr>
+</table>
+<input type="hidden" name="client" value="pub-0215533293904699"></input>
+<input type="hidden" name="forid" value="1"></input>
+<input type="hidden" name="ie" value="GB2312"></input>
+<input type="hidden" name="oe" value="GB2312"></input>
+<input type="hidden" name="flav" value="0000"></input>
+<input type="hidden" name="sig" value="9T4eZKQDtb9hsBaW"></input>
+<input type="hidden" name="cof" value="GALT:#008000;GL:1;DIV:#336699;VLC:663399;AH:center;BGC:FFFFFF;LBGC:336699;ALC:0000FF;LC:0000FF;T:000000;GFNT:0000FF;GIMP:0000FF;LH:30;LW:80;L:http://www.jiexi360.cn/images/logo1.gif;S:http://www.jiexi360.cn;FORID:1"></input>
+<input type="hidden" name="hl" value="zh-CN"></input>
+</td></tr></table>
+</form><!-- SiteSearch Google -->   </div>
+<div class=col2>
+<div class=topinfo>
+{$MY_TOP}
+</div></div>
+<div class=col3>
+<div class=recommendinfo>
+<h3><span>精彩推荐</span> </h3>
+<ul>
+【ArticleList(0,0,false,0,4,false,true,,0,3,False,26,0)】  <li><SPAN class=date>{$UpdateDate}</span> <A title="{$Title}" 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】
+</ul>
+</div></div></div>
+<div class="clearfix wrap layout-col2ultra">
+<div class=col1>
+<div class=box>
+<div class=box_title>
+<h3>热点栏目导航</h3></div>
+<div class=box_1>
+{$MY_热点栏目导航}
+</div></div>
+<div class=ad_left><iframe id="A3" src="http://images.chinaz.com/newindex_images/A3.htm" frameborder="0" width="280" scrolling="no" height="100"></iframe></div>
+<div class=box>
+<div class=box_title>
+<h3>考研信息</h3></div>
+<div class=box_1>
+<ul class=left_box>
+【ArticleList(1,1,true,0,10,false,false,,0,3,False,40,0)】  <li>· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】
+</ul>
+</div></div>
+<div class=ad_left><iframe id="A4" src="http://images.chinaz.com/newindex_images/A4.htm" frameborder="0" width="280" scrolling="no" height="100"></iframe></div>
+<div class=box>
+<div class=box_title>
+<h3>论坛热帖</h3></div>
+<div class=box_1>
+<ul class=left_box>
+<script src="bbs/Dv_News.asp?GetName=hottopic"></script>
+</ul></div></div>
+<div class=box>
+<div class=box_title>
+<h3>论坛新帖</h3></div>
+<div class=box_1>
+<script src="bbs/Dv_News.asp?GetName=newtopic"></script></div></div>
+<div class="box">
+        <div class="box_title"><h3>按图索骥</h3></div>
+        <div class="box_1">
+        <ul class="tj_box">
+{$MY_热门图片(48)}      </ul>
+        </div>
+    </div>
+<div class=box>
+<div class=box_title>
+<h3>常用答案下载</h3></div>
+<div class=box_1>
+<ul class=cy_box>
+<li>
+  <h4>建筑工程：</h4><a 
+  href="http://down.chinaz.com/soft/18753.htm" 
+  target=_blank>PHPWind</a> | <a 
+  href="http://down.chinaz.com/soft/14780.htm" 
+  target=_blank>动网</a><a 
+  href="{$InstallDir}zhuanti/dvbbs/index.htm" 
+  target=_blank>(专题)</a> | <a 
+  href="http://down.chinaz.com/soft/19388.htm" 
+  target=_blank>Discuz!</a> | <a 
+  href="http://down.chinaz.com/soft/11303.htm" 
+  target=_blank>vBB</a> <a 
+  href="http://down.chinaz.com/soft/18878.htm" 
+  target=_blank>LeadBBS</a> <a 
+  href="http://down.chinaz.com/soft/19659.htm" 
+  target=_blank>BbsMax</a> | <a 
+  href="http://down.chinaz.com/soft/19442.htm" 
+  target=_blank>phpbb</a> | <A title="" 
+  href="http://down.chinaz.com/soft/6209.htm" target=_blank>ipb</a> 
+  <li>
+  <h4>计算机：</h4><a 
+  href="http://down.chinaz.com/soft/18929.htm" 
+  target=_blank>DEDECMS</a> | <a 
+  href="http://down.chinaz.com/soft/19488.htm" 
+  target=_blank>PHPCMS</a> | <a 
+  href="http://down.chinaz.com/soft/19486.htm" 
+  target=_blank>风讯</a> | <a 
+  href="http://down.chinaz.com/soft/18652.htm" 
+  target=_blank>PHP168</a> | <a 
+  href="http://down.chinaz.com/soft/19055.htm" 
+  target=_blank>新云</a> <a 
+  href="http://down.chinaz.com/soft/17119.htm" 
+  target=_blank>CMSware</a> | <a 
+  href="http://down.chinaz.com/soft/18928.htm" 
+  target=_blank>帝国</a> | <a 
+  href="http://down.chinaz.com/soft/12826.htm" 
+  target=_blank>Joomla</a> | <a 
+  href="http://down.chinaz.com/soft/18683.htm" 
+  target=_blank>网奇</a> 
+  <li>
+  <h4>外语： </h4><a 
+  href="http://down.chinaz.com/soft/19433.htm" 
+  target=_blank>PJBLOG</a> | <a 
+  href="http://down.chinaz.com/soft/14482.htm" 
+  target=_blank>Z-BLOG</a> | <a 
+  href="http://down.chinaz.com/soft/18194.htm" 
+  target=_blank>OBLOG</a> | <a 
+  href="http://down.chinaz.com/soft/19768.htm" 
+  target=_blank>WordPress</a> 
+  <li>
+  <h4>常用软件：</h4><a 
+  href="http://down.chinaz.com/soft/12740.htm" 
+  target=_blank>AutoCAD</a> | <a 
+  href="http://down.chinaz.com/soft/8236.htm" 
+  target=_blank>FLAC</a> | <a 
+  href="http://down.chinaz.com/soft/17304.htm" 
+  target=_blank>FlashFXP</a> | <a 
+  href="http://down.chinaz.com/soft/18499.htm" 
+  target=_blank>快车</a> | <a 
+  href="http://down.chinaz.com/soft/10672.htm" 
+  target=_blank>Serv-U</a> | <a 
+  href="http://down.chinaz.com/soft/17304.htm" 
+  target=_blank>FlashFXP</a> | <a 
+  href="http://down.chinaz.com/soft/1449.htm" 
+  target=_blank>Dreamweaver</a> </li></ul></div></div>
+<div class=ad_left><script language='javascript' src='{$InstallDir}{$ADDir}/200912/9.js'></script></div></div>
+<div class=col2>
+<div class=col1>
+<div class=box>
+<div class=box_title><span><a 
+  href="{$InstallDir}New.html" 
+target=_blank>今日更新文章列表</span> <h3><a 
+  href="{$InstallDir}news/">新闻资讯</a></h3></div>
+【ArticleList(1,3,true,0,1,false,true,,0,3,False,30,120)】<div class=box_bt><a 
+  href="{$ArticleUrl}" 
+target=_blank>{$Title}</a></div>
+<div class=box_text>{$Content}</div>【/ArticleList】
+<div class=box_1>
+<ul class=center_box>
+【ArticleList(1,3,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】
+  </ul>
+</div></div></div>
+<div class=col2>
+<div class=box>
+<div class="box_title tab">
+<h3>最新下载</h3>
+<ul class=tabitem>
+  <li><a class=current id=down1 onmouseover=javascript:doClick_down(this) 
+  href="{$InstallDir}Soft/" target=_blank>课后答案</a> </li>
+  <li><a id=down2 onmouseover=javascript:doClick_down(this) 
+  href="{$InstallDir}Soft/" target=_blank>课件资料</a> </li>
+  <li><a id=down3 onmouseover=javascript:doClick_down(this) 
+  href="{$InstallDir}Soft/" target=_blank>习题练习</a> </li>
+  <li><a id=down4 onmouseover=javascript:doClick_down(this) 
+  href="{$InstallDir}Soft/" target=_blank>考研习题</a> 
+</li></ul></div>
+<div class=box_1>
+<ul class=down_box id=d_con1 style="DISPLAY: block">【SoftList(2,12,true,0,10,false,false,,0,3,False,50,50)】<li><a href="{$SoftUrl}" target="_blank" title="{$SoftName}">{$SoftName}</a></li>【/SoftList】</ul>
+<ul class="down_box disable" id=d_con2>【SoftList(2,5,true,0,10,false,false,,0,3,False,50,50)】<li><a href="{$SoftUrl}" target="_blank" title="{$SoftName}">{$SoftName}</a></li>【/SoftList】</ul>
+<ul class="down_box disable" id=d_con3>【SoftList(2,4,true,0,10,false,false,,0,3,False,50,50)】<li><a href="{$SoftUrl}" target="_blank" title="{$SoftName}">{$SoftName}</a></li>【/SoftList】</ul>
+<ul class="down_box disable" id=d_con4>【SoftList(2,13,true,0,10,false,false,,0,3,False,50,50)】<li><a href="{$SoftUrl}" target="_blank" title="{$SoftName}">{$SoftName}</a></li>【/SoftList】</ul></div></div>
+<div class="box infopublish">
+<div class=box_title>
+<h3>答案需求信息发布</h3></div>
+<div class="box_1 clearfix">
+<ul class=v-tab>
+  <li><a class=current id=jy1 onmouseover=javascript:doClick_jy(this) 
+  href="#">理科答案</a> </li>
+  <li><a id=jy2 onmouseover=javascript:doClick_jy(this) 
+  href="#">工科答案</a> </li>
+  <li><a id=jy3 onmouseover=javascript:doClick_jy(this) 
+  href="#">文科答案</a> </li>
+  <li><a id=jy4 onmouseover=javascript:doClick_jy(this) 
+  href="#">考研数学</a> </li>
+  <li><a id=jy5 onmouseover=javascript:doClick_jy(this) 
+  href="#">考研英语</a> </li>
+  <li><a id=jy6 onmouseover=javascript:doClick_jy(this) 
+  href="#">考研政治</a> </li>
+  <li><a id=jy7 onmouseover=javascript:doClick_jy(this) 
+  href="#">考研专业</a> </li>
+  <li><a id=jy8 onmouseover=javascript:doClick_jy(this) 
+  href="#">英语等级</a> </li></ul>
+<ul class="left_box float_left" id=jy_con1 style="DISPLAY: block">
+【ArticleList(1,3,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con2>
+【ArticleList(1,4,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con3>
+【ArticleList(1,5,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con4>
+【ArticleList(1,4,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con5>
+【ArticleList(1,0,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con6>
+【ArticleList(1,1,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con7>
+【ArticleList(1,9,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul>
+<ul class="left_box float_left disable" id=jy_con8>
+【ArticleList(1,10,true,0,10,false,false,,0,3,False,32,0)】<li>· <a href="{$ArticleUrl}" target=_blank>{$Title}</a> </li>【/ArticleList】</ul></div></div></div>
+<div class=span2><script language='javascript' src='{$InstallDir}{$ADDir}/200912/11.js'></script></div>
+<div class=col1>
+<div class=box>
+<div class=box_title>
+<h3><a 
+  href="{$InstallDir}tech/List_29.html">教育新闻资讯</a></h3></div>
+【ArticleList(0,2,true,0,1,false,true,,0,3,False,30,60)】<div class=box_bt><a 
+  href="{$ArticleUrl}" 
+target=_blank>{$Title}</a></div>
+<div class=box_text>{$Content}</div>【/ArticleList】
+<div class=box_1>
+<ul class=center_box>
+【ArticleList(0,2,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】</ul></div></div>
+<div class=box>
+<div class=box_title>
+<h3><a 
+  href="{$InstallDir}Quotation/List_41.html">热门文章</a></h3></div>
+【ArticleList(0,0,true,0,1,false,true,,0,3,False,30,60)】<div class=box_bt><a 
+  href="{$ArticleUrl}" 
+target=_blank>{$Title}</a></div>
+<div class=box_text>{$Content}</div>【/ArticleList】
+<div class=box_1>
+<ul class=center_box>
+【ArticleList(0,4,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】</ul></div></div></div>
+<div class=col2>
+<div class=box>
+<div class=box_title>
+<h3><a 
+  href="{$InstallDir}tech/List_30.html">推荐论文</a></h3></div>
+【ArticleList(1,0,true,0,1,false,true,,0,3,False,30,60)】<div class=box_bt><a 
+  href="{$ArticleUrl}" 
+target=_blank>{$Title}</a></div>
+<div class=box_text>{$Content}</div>【/ArticleList】
+<div class=box_1>
+<ul class=center_box>
+【ArticleList(2,3,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】</ul></div></div>
+<div class=box>
+<div class=box_title>
+<h3><a 
+  href="{$InstallDir}Quotation/List_40.html">推荐答案下载</a></h3></div>
+【SoftList(2,0,true,0,1,false,true,,0,3,False,30,60)】<div class=box_bt><a 
+  href="{$SoftUrl}" 
+target=_blank>{$SoftName}</a></div>
+<div class=box_text>{$SoftIntro}</div>【/SoftList】
+<div class=box_1>
+<ul class=center_box>
+【SoftList(2,0,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$SoftUrl}" 
+  target=_blank>{$SoftName}</a></li>【/SoftList】</ul></div></div>
+</div>
+<div class=span2><script language='javascript' src='{$InstallDir}{$ADDir}/200912/10.js'></script></div>
+<div class=col1>
+<div class=box>
+<div class=box_title>
+<h3><a 
+  href="{$InstallDir}Quotation/List_36.html">最新评论</a></h3></div>
+<div class=box_1>
+<ul class=center_box>
+【ArticleList(2,2,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】</ul></div></div></div>
+<div class=col2>
+<div class=box>
+<div class=box_title>
+<h3><a 
+  href="{$InstallDir}supply/Index.html">答案需求信息</a></h3></div>
+<div class=box_1>
+<ul class=center_box>
+【ArticleList(2,1,true,0,15,false,false,,0,3,False,36,0)】  <li><!--span>{$UpdateDate}</span-->· <a 
+  href="{$ArticleUrl}" 
+  target=_blank>{$Title}</a></li>【/ArticleList】</ul></div></div></div>
+<div style="CLEAR: both; OVERFLOW: hidden; HEIGHT: 0px"></div></div></div>
+<div class="box line">
+<div class=box_title>
+<h3>友情链接：欢迎申请本站友情链接，要求PR>=3或百度收录1000以上.QQ：179047367</h3></div>
+<div class=box_1>
+<ul class=box_line>
+  <li class=bv>
+{$ShowFriendSite(2,28,7,2)}
+ </li></ul></div></div>
+{$MY_中国站长站底部}
+</body>
+</html>

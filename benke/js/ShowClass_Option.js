@@ -1,0 +1,1 @@
+document.write("<option value='7'>建筑装饰</option><option value='8'>土木外语</option><option value='9'>土木力学</option><option value='10'>土木专业课</option><option value='11'>土木指导</option>");

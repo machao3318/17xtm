@@ -1,0 +1,1 @@
+document.write("<img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/news/ShowClass.asp?ClassID=15' title='' target='_top'><b>Ç°ÑØ×ÊÑ¶</b></a><br>");

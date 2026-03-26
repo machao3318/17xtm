@@ -1,0 +1,1 @@
+document.write("<table border='0' cellpadding='0' cellspacing='2'><tr><td valign='top' nowrap>¡¾<a class='LinkNavigation' href='/news/ShowClass.asp?ClassID=15' title='' target='_self'>Ç°ÑØ×ÊÑ¶</a>¡¿</td><td valign='top'></td></tr><tr></tr></table>");

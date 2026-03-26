@@ -1,0 +1,1 @@
+document.write("<option value='4'>结构师</option><option value='5'>建造师</option><option value='13'>监理师</option><option value='16'>岩土师</option>");

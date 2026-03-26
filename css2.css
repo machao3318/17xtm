@@ -1,0 +1,277 @@
+body {
+	background: url("bg.gif") rgb(255, 255, 255); margin: 0px; padding: 0px; color: #000000; font-family: Arial, Helvetica, sans-serif; font-size: 9pt;
+}
+img {
+	border: currentColor;
+}
+ul {
+	margin: 0px; padding: 0px; list-style-type: none;
+}
+li {
+	margin: 0px; padding: 0px; list-style-type: none;
+}
+a {
+	color: rgb(0, 0, 0); text-decoration: none;
+}
+a:hover {
+	color: rgb(254, 157, 1);
+}
+#main {
+	background: rgb(255, 255, 255); margin: 0px auto; padding: 0px; width: 960px;
+}
+#head {
+	margin: 0px auto; padding: 10px 0px; width: 940px; height: 225px;
+}
+.title {
+	color: rgb(254, 157, 1); font-family: Arial, Helvetica, sans-serif; font-size: 11pt; font-weight: bold;
+}
+#footer {
+	margin: 0px auto; padding: 6px; width: 940px; height: auto; !important;
+}
+#position {
+	background: url("posi_icon.png") no-repeat 10px 0px; margin: 0px auto; width: 940px; height: 30px;
+}
+#body {
+	margin: 0px auto; padding: 0px; width: 940px; overflow: hidden; min-height: 350px;
+}
+#leftnavi {
+	background: url("leftnavibb.gif") no-repeat left bottom rgb(239, 239, 239); margin: 0px 30px -1000px 0px; width: 160px; padding-bottom: 1000px; float: left;
+}
+#leftnavitt {
+	background: url("leftnavi_bg.jpg") no-repeat; padding: 10px 0px 0px 60px; width: 100px; height: 20px; color: rgb(255, 255, 255); font-size: 12pt; font-weight: bold;
+}
+#leftnavimm {
+	padding: 5px 20px; width: 120px;
+}
+#leftnavimm ul li {
+	width: 120px; height: 20px; padding-top: 10px; border-bottom-color: rgb(204, 204, 204); border-bottom-width: 1px; border-bottom-style: dashed;
+}
+#leftnavimm ul a {
+	color: rgb(102, 102, 102); font-size: 10pt; font-weight: bold; text-decoration: none;
+}
+#leftnavimm ul a:hover {
+	color: rgb(255, 140, 8);
+}
+#leftnavimm img {
+	padding: 0px 10px 0px 0px;
+}
+#bodycontent {
+	width: 740px; float: left;
+}
+#position {
+	background: url("posi_icon.gif") no-repeat left bottom; padding: 7px 0px 0px 20px; width: 720px; height: 23px; color: rgb(102, 102, 102); font-size: 11pt; font-weight: bold;
+}
+.content {
+	width: 100%; height: auto;
+}
+.content ul {
+	min-height: 280px;
+}
+.content ul li {
+	padding: 10px 0px 0px; width: 100%; border-bottom-color: rgb(153, 153, 153); border-bottom-width: 1px; border-bottom-style: dashed; position: relative;
+}
+.content .date {
+	right: 5px; color: rgb(153, 153, 153); font-size: 8pt; display: inline; position: absolute;
+}
+.content img {
+	padding: 0px 5px 0px 0px;
+}
+.ntitle {
+	text-align: center; font-size: 10pt; font-weight: bold;
+}
+.ninfo {
+	text-align: center; color: rgb(102, 102, 102); border-bottom-color: rgb(204, 204, 204); border-bottom-width: 2px; border-bottom-style: dotted;
+}
+.ncontent {
+	padding: 10px 0px; color: rgb(51, 51, 51); line-height: 20px;
+}
+.ncontent a {
+	color: rgb(47, 122, 186); font-size: 10pt; font-weight: bold; text-decoration: underline;
+}
+.ncontent a:hover {
+	text-decoration: none;
+}
+.ncontent p {
+	margin: 5px 0px;
+}
+.photoTC {
+	margin: 0px 10px 0px 0px; border: 5px solid rgb(216, 206, 194); width: 160px; height: 188px; float: left;
+}
+.homepage {
+	margin: 5px 0px 0px; color: rgb(221, 0, 0); font-size: 9px; font-weight: bold;
+}
+.homepage a {
+	color: rgb(153, 153, 153); line-height: 2em;
+}
+.homepage span {
+	font-weight: bold;
+}
+.special a {
+	color: rgb(0, 0, 0); font-family: Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: normal; text-decoration: none;
+}
+.special a:hover {
+	color: rgb(254, 157, 1);
+}
+.coffeetime a {
+	color: rgb(255, 0, 0); font-family: Arial, Helvetica, sans-serif; font-size: 9pt; font-weight: normal; text-decoration: none;
+}
+.coffeetime a:hover {
+	color: rgb(0, 0, 0);
+}
+
+a:link {
+	color: rgb(0, 0, 0); font-size: 12px; text-decoration: none;
+}
+a:hover {
+	color: rgb(0, 102, 255); font-size: 12px; text-decoration: underline;
+}
+ul {
+	margin: 0px; padding: 0px; list-style-type: none;
+}
+li {
+	margin: 0px; padding: 0px; list-style-type: none;
+}
+dl {
+	margin: 0px;
+}
+dd {
+	margin: 0px;
+}
+dt {
+	margin: 0px;
+}
+#yd {
+	margin: 0px auto; width: 1000px; height: 600px;
+}
+#top {
+	margin: 0px auto;
+	width: 930px;
+	height: 188px;
+	margin-top: 4px;
+	margin-bottom: 2px;
+}
+#menu {
+	background: url("images/nav.jpg"); margin: 0px auto; width: 900px; height: 23px;
+}
+#menu a {
+	width: 68px; height: 23px; text-align: center; color: rgb(255, 255, 255); line-height: 23px; text-decoration: none; margin-right: 7px; float: left; display: block;
+}
+#menu a.last {
+	margin-right: 0px;
+}
+#menu a:hover {
+	background: url("images/nav_v.jpg") no-repeat; text-align: center; color: rgb(0, 126, 213); text-decoration: none;
+}
+#menu li {
+	line-height: 23px; float: left;
+}
+#welcome {
+	background-position: 0px 32px; margin: 0px auto; width: 865px; height: 25px; padding-top: 10px; padding-right: 15px; padding-left: 20px; background-image: url("images/qp_07.jpg"); background-repeat: repeat-x;
+}
+#gonggao {
+	background-position: 35px 3px; background-repeat: no-repeat;
+}
+#gonggao img {
+	padding-right: 5px;
+}
+#gonggao a {
+	color: rgb(0, 126, 213); text-decoration: none;
+}
+#gonggao a:hover {
+	color: rgb(255, 102, 0); text-decoration: none;
+}
+#yuyan {
+	color: rgb(255, 102, 0);
+}
+#yuyan a {
+	color: rgb(255, 102, 0); text-decoration: none;
+}
+#yuyan a:hover {
+	color: rgb(255, 102, 0); text-decoration: underline;
+}
+.english {
+	font-family: Arial, Helvetica, sans-serif; font-size: 11px;
+}
+img {
+	border: currentColor;
+}
+.news {
+	margin: 0px auto; padding: 10px 0px 0px; width: 940px; height: 250px;
+}
+#newspic {
+	padding: 0px; width: 320px; height: 245px; float: left; position: relative;
+}
+#newspic ul {
+	right: 12px; bottom: 9px; position: absolute;
+}
+#newspic ul li {
+	margin: 0px 0px 0px 2px; width: 15px; text-align: center; font-family: Arial, Helvetica, sans-serif; font-weight: bold; float: left;
+}
+.normal {
+	background: rgb(184, 215, 246); border: 1px solid rgb(47, 122, 187); height: 15px; color: rgb(1, 72, 124); line-height: 15px;
+}
+.now {
+	background: rgb(254, 208, 131); border: 1px solid rgb(255, 153, 0); height: 18px; color: rgb(255, 153, 0); line-height: 18px;
+}
+.picframe {
+	background: url("pic_bg.jpg") rgb(238, 238, 238); padding: 10px; width: 300px; height: 223px;
+}
+#newsdetail {
+	margin: 0px 0px 0px 20px; width: 600px; height: 245px; float: left;
+}
+#link {
+	padding: 0px; width: 320px; height: 250px; float: left; position: relative;
+}
+#link_title {
+	background: rgb(255, 255, 255); padding: 5px; border: currentColor; left: 30px; height: 20px; line-height: 20px; position: absolute;
+}
+#link_content {
+	padding: 20px 10px 10px; border: 3px solid rgb(177, 212, 244); left: 0px; top: 10px; width: 294px; height: 200px; position: absolute;
+}
+#noticedetails {
+	margin: 10px 0px 0px 20px; width: 450px; height: 240px; float: left;
+}
+#fastlink {
+	margin: 0px 0px 0px 15px; width: 125px; float: left;
+}
+#fastlink img {
+	padding: 3px;
+}
+#link_content p {
+	margin: 0px; padding: 0px; line-height: 25px;
+}
+#link_content img {
+	padding: 0px 10px 0px 0px;
+}
+#footer a {
+	color: rgb(153, 153, 153); text-decoration: none;
+}
+#footer a:hover {
+	text-decoration: underline;
+}
+#footer p {
+	margin: 0px; padding: 0px;
+}
+#main_footer {
+	margin: 0px auto; padding: 6px 0px; width: 940px; height: auto;
+}
+#link_footer {
+	padding: 6px 0px; width: 940px; height: 30px; border-top-color: rgb(254, 157, 1); border-top-width: 5px; border-top-style: solid;
+}
+#content_footer {
+	margin: 0px; width: 810px; height: 20px; float: left;
+}
+#content_footer p {
+	height: 20px; line-height: 35px;
+}
+#copyright_footer {
+	background: rgb(47, 122, 187); width: 940px; height: 25px; text-align: center;
+}
+
+#footer .line2 {
+	color: rgb(255, 255, 255);
+	padding-top: 4px;
+}
+#footer .line2 a {
+	color: rgb(255, 255, 255);
+}

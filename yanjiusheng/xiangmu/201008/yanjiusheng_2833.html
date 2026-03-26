@@ -1,0 +1,297 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>某隧道不同支护条件下的FLAC3D数值分析-科研项目-土木研究生-一起学土木网</title>
+<meta http-equiv=Content-Type content="text/html; charset=gb2312">
+<meta name=Keywords content="盾构隧道" />
+<meta name=Description content="" />
+<link href="/skin/chinaz/style.css" type=text/css rel=stylesheet>
+<script src="/skin/chinaz/js.js" type=text/javascript></script>
+<meta content="MSHTML 6.00.2900.5512" name=GENERATOR>
+<script language="JavaScript" type="text/JavaScript">
+   function Check()
+   {  
+    if (document.form1.Name.value=="")
+    {     
+     alert("请输入昵称！");
+     document.form1.Name.focus(); 
+     return false;   
+    }   
+    if (document.form1.Content.value=="")
+    {    
+     alert("请输入评论内容！"); 
+     document.form1.Content.focus(); 
+     return false;   
+    }  
+    return true; 
+   }
+   </script>
+<script language="JavaScript">
+<!--
+//改变图片大小
+function resizepic(thispic)
+{
+  return true;
+}
+//无级缩放图片大小
+function bbimg(o)
+{
+  return true;
+}
+-->
+</script>
+<script src="/JS/prototype.js"></script>
+<script src="/JS/scriptaculous.js"></script>
+<script src="/JS/checklogin.js"></script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/m.js"></script>
+</head>
+
+<body>
+<div class=container>
+<div class="clearfix header">
+<div class=topnav><span style="float:left;">
+  <a href="/sheji/ShowClass.asp?classID=1">论文指导</a>|<a href="/sheji/ShowClass.asp?classID=2">论文范例</a>|<a href="/kaoyan/ShowClass.asp?classID=3">高校导航</a>|<a href="/zige/ShowClass.asp?classID=4">结构师</a>|<a href="/zige/ShowClass.asp?classID=5">建造师</a>|<a href="/kaoyan/ShowClass.asp?classID=6">大家名师</a>|<a href="/benke/ShowClass.asp?classID=7">建筑装饰</a>|<a href="/benke/ShowClass.asp?classID=8">土木外语</a>|<a href="/benke/ShowClass.asp?classID=9">土木力学</a>|<a href="/benke/ShowClass.asp?classID=10">土木专业课</a>|<a href="/benke/ShowClass.asp?classID=11">土木指导</a>|<a href="/yanjiusheng/ShowClass.asp?classID=12">研究方法</a>|<a href="/zige/ShowClass.asp?classID=13">监理师</a>|<a href="/jiuye/ShowClass.asp?classID=14">企业介绍</a>|<a href="/news/ShowClass.asp?classID=15">前沿资讯</a>|<a href="/zige/ShowClass.asp?classID=16">岩土师</a>|<a href="/yanjiusheng/ShowClass.asp?classID=17">科研项目</a>|<a href="/xiazai/ShowClass.asp?classID=18">图纸下载</a>|<a href="/tupian/ShowClass.asp?classID=19">图片资料</a>|<a href="/xiazai/ShowClass.asp?classID=20">论文下载</a>|</span>
+</div>
+<div class=brand>
+<h1 class=site-name>http://www.17xtm.com- 一起学土木网</h1><a class=site-logo title="一起学土木网" 
+href="http://www.17xtm.com" rel=home><img src='/images/logo.gif' width='165' height='60' border='0' /></a> </div>
+<div class=ad-banner><iframe id="baiduSpFrame" border="0" vspace="0" hspace="0" marginWidth="0" marginHeight="0" frameSpacing="0" frameBorder="0" scrolling="no" width="468" height="60" src="http://spcode.baidu.com/spcode/spstyle/style2098.jsp?tn=jiexi360_sp&ctn=0&styleid=2098"></iframe></div>
+<div class=ad-text>
+<!-- 广告位：logo右250*60 -->
+<script type="text/javascript" >BAIDU_CLB_SLOT_ID = "144463";</script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/o.js"></script>
+</div></div>
+<div class=nav>
+<div class=navinner>
+<ul class=navlist>
+   <li><a href="/">首页</a> </li>
+  <li><a id=nav_1 onMouseOver="showMenu('nav_1','subnav1')" 
+  href="/news/">行业动态</a> 
+  <div class="subnav disable" id=subnav1>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/news/ShowClass.asp?ClassID=15">行业资讯</a> | <a href="/news/ShowClass.asp?ClassID=33">考研信息</a> | <a href="/news/ShowClass.asp?ClassID=2">政策法规</a> | <a href="/news/ShowClass.asp?ClassID=2">就业信息</a> </span></p></div></li>
+  <li><a id=nav_2 onMouseOver="showMenu('nav_2','subnav2')" 
+  href="/benke/">本科土木</a> 
+  <div class="subnav disable" id=subnav2>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> | <a href="/benke/ShowClass.asp?ClassID=8">土木外语</a> | <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> |  <a href="/benke/ShowClass.asp?ClassID=9">土木力学</a> | <a href="/benke/ShowClass.asp?ClassID=10">土木专业课</a> | <a href="/benke/ShowClass.asp?ClassID=11">土木指导</a>
+  </span></p></div></li>
+  <li><a id=nav_3 onMouseOver="showMenu('nav_3','subnav3')" 
+  href="/sheji/">毕业设计</a> 
+  <div class="subnav disable" id=subnav3>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/sheji/ShowClass.asp?ClassID=1">论文指导</a> | <a href="/sheji/ShowClass.asp?ClassID=2">论文范例</a> | <a href="/xiazai/ShowClass.asp?ClassID=20">论文下载</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a> | <a href="http://www.jiexi360.cn/sheji.htm">毕业设计</a> | <a href="/">论文检索</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a></span></p></div></li>
+  <li><a id=nav_4 onMouseOver="showMenu('nav_4','subnav4')" 
+  href="/kaoyan/">土木考研</a> 
+  <div class="subnav disable" id=subnav4>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/kaoyan/ShowClass.asp?ClassID=20">高校导航</a> | <a href="/kaoyan/ShowClass.asp?ClassID=22">大家名师</a> | <a href="/xiazai/ShowClass.asp?ClassID=18">图纸下载</a> |  <a href="/tupian/">工程图片</a> | <a href="/kaoyan/ShowClass.asp?ClassID=20">注册考试</a>
+  </span></p></div></li>
+  <li><a id=nav_5 onMouseOver="showMenu('nav_5','subnav5')" 
+  href="/yanjiusheng/">土木研究生</a> 
+  <div class="subnav disable" id=subnav5>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/yanjiusheng/ShowClass.asp?ClassID=18">研究方法</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=19">科研项目</a> | <a href="http://gqm.jiexi360.cn">优秀团队</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=32">医学答案</a> 
+  </span></p></div></li>
+  <li><a id=nav_6 onMouseOver="showMenu('nav_6','subnav6')" 
+  href="/zige/">资格考试</a> 
+  <div class="subnav disable" id=subnav6>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/zige/ShowClass.asp?ClassID=4">结构师</a> | <a href="/zige/ShowClass.asp?ClassID=5">建造师</a> |<a href="/zige/ShowClass.asp?ClassID=13">监理师</a> | <a href="/zige/ShowClass.asp?ClassID=16">岩土师</a> 
+  </span></p></div></li>
+  <li><a id=nav_7 onMouseOver="showMenu('nav_7','subnav7')" 
+  href="/jiuye/">就业信息</a> 
+  <div class="subnav disable" id=subnav7>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/jiuye/ShowClass.asp?ClassID=17">企业介绍</a> | <a href="/jiuye/ShowClass.asp?ClassID=24">理科资料</a> | <a href="/zige/ShowClass.asp?ClassID=25">文科资料</a> | <a href="/zige/ShowClass.asp?ClassID=27">医学资料</a>  
+  </span></p></div></li></ul></div></div>
+<div class="note"><span><a href="/user/user_login.asp"><img src="/skin/chinaz/td_icon.gif" align="absbottom" /> 会员登录</a>  
+  <a href="/reg/User_Reg.asp"><img src="/skin/chinaz/tg_icon.gif" align="absbottom"/> 会员注册</a></span>
+  <b>网站资讯通告:</b><tr>
+                  <td class=showa width=280 background=/Skin/Ocean/Announce_02.jpg>
+                  <MARQUEE onmouseover=this.stop() onmouseout=this.start() scrollAmount=1 scrollDelay=4 width=430 align="left"><p>&nbsp;&nbsp;没有公告</p></MARQUEE></td>
+                </tr>
+
+ </div>
+<div class="clearfix wrap layout-cols2">
+<div class=col1>
+<div id=news>
+<h1>某隧道不同支护条件下的FLAC3D数值分析</h1><script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-20 */
+google_ad_slot = "9999042893";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<div class=times>作者：<a href='/ShowAuthor.asp?ChannelID=1004&AuthorName=jiexi360' title='jiexi360'>jiexi360</a>&nbsp;&nbsp;&nbsp;&nbsp;教程来源：<a href='/ShowCopyFrom.asp?ChannelID=1004&SourceName=原创'>原创</a>&nbsp;&nbsp;&nbsp;&nbsp;点击数：<script language='javascript' src='/yanjiusheng/GetHits.asp?ArticleID=2833'></script>&nbsp;&nbsp;&nbsp;&nbsp;更新时间：2010-8-17<a href="javascript:window.open('http://shuqian.qq.com/post?from=3&jumpback=2&noui=1&uri='+encodeURIComponent(document.location.href)+'&title='+encodeURIComponent(document.title),'','width=930,height=570,left=50,top=50,toolbar=no,menubar=no,location=no,scrollbars=yes,status=yes,resizable=yes');void(0)" style="text-decoration:none;color:#155da5;display:block;background:url('http://shuqian.qq.com/img/add.gif') no-repeat 0px 0px;height:23px;width:116px;padding:2px 2px 0px 20px;font-size:12px;">收藏到QQ书签</a></div>
+<div class=content id=textbody>
+<table><tr> 
+    <td height="300" colspan="2" valign="top" id="fontzoom" style="word-break:break-all;Width:fixed"><table border="0" align="left" cellpadding="10" cellspacing="0">
+      <tr>
+        <td><script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+      </tr>
+    </table>
+      <P>文章摘要：摘要：本文通过运用FLAC3D数值方法对隧道围岩进行了开挖与支护模拟，计算中采用摩尔－库仑弹塑性计算模型，隧道围岩与支护结构之间采用接触单元。通过计算得出不同的支护方式作用下开挖段的地表沉降、基底隆起和围岩的位移，为工程设计与施工提供参考。关键词：FLAC3D；围岩；隧道开挖与支护；稳定性分析1.FLAC简介FLAC[1]是快速拉格朗日差分分析（FastLagrangianAnalysisofCo......</P>
+<P><BR>sp;由图3 可看出，采用间距1m 布置锚杆加固时，在锚杆轴力最大为1.5×104N 其中接近掌子面处出现较大的压应力，应力松弛带范围较无支护状态时小。由图3 可看出，在锚杆的作用下，围岩变形量有所减小，拱顶最大位移为2cm；拱顶、拱腰、边墙的壁而位移最大约1.5cm 左右，围岩内部3m 范围内位移量在0.5cm～3cm 之间。此时围岩的位移量和应力松弛范围能满足围岩稳定要求，围岩可以保持稳定。不会将产生大变形、坍塌。 </P>
+<P>　　由以上分析可知，在对软弱围岩（尤其是物理力学性质已经恶化的围岩）的支护中，锚杆改变了边界岩体的受力状态，使其由一维应力状态转化为三维受力状态，在一定程度上提高了岩体的承载能力，能有效的改善围岩的力学性质，对软弱围岩的支护有较好的作用效果。</P>
+<P>　　3.2 锚杆间距2米施加钢拱架计算结果 </P>
+<P>　　锚杆、喷混凝土支护都是利用其柔性和韧性，整体刚度不高。对软弱破碎围岩，因围岩稳定性差，开挖后应该采用具有较大刚度的支护结构，以阻止围岩的过度变形和承受部分松弛荷载，因此需要增加刚性支护结构；钢拱架便是一种性能良好的刚性支护结构。 </P>
+<P>　　在Ⅴ级围岩中，隧道在台阶法开挖时，支护参数为锚杆间距2 米，并安装钢拱架，分析隧道围岩稳定性。隧道采用的钢拱架支护结构有格栅钢架、工字钢。针对不同的衬砌类型而选用不同的衬砌结构和支护参数。同时，为抑制拱底围岩变形，应施作钢筋混凝土仰拱。施工中钢拱架的布置形式如图8 所示。</P>
+<P>　　由图9、图10可看出，在拱顶掌子面前方范围内，出现大范围的拉应力集中区，围岩将出现拉张破坏，拱顶位移向上达到3cm左右；拱腰和拱脚处出现压应力集中；掌子面前方约15m-25m处有较大变形，拱顶和拱底均有应力集中现象；拱顶最大位移达4cm。在施作钢拱架之后，围岩位移得到有效的抑制；拱顶和围岩内部最大位移在4cm之内；可见，在施作钢拱架和仰拱之后，由于支护结构刚度增大，围岩的位移得到明显的控制，但围岩应力分布很不均匀，拉应力范围和量级都较大。在实际施工过程中在掌子面前方破碎围岩处应加大支护参数；可以考虑通过加密锚杆措施来提高隧道围岩稳定性。 </P>
+<P>　　4. 总结 </P>
+<P>　　（1） 对软弱破碎围岩开挖后必须及时支护，如果支护不及时则使围岩物理力学性质恶化、松弛范围扩大，将造成围岩大变形、塌方等严重后果。从隧道开挖初期支护后的整体安全情况来看，拱肩处为最不稳定区域，其次为拱脚和拱顶[4]。 </P>
+<P>　　（2） 对比采用1m×1m间距布置锚杆的支护效果，围岩受力形式基本相同；但围岩变形、松弛情况下加密锚杆支护可取到更好的支护效果。锚杆最大轴力的总体趋势为拱顶到拱肩部位增大，拱肩到拱脚为先减小后增大，在拱脚部位达到最大值。在有些部位相邻锚杆受力变化较大，可以考虑采用长短结合的方式达到经济有效的目的。 </P>
+<P>　　（3）对软弱破碎围岩的支护，比较了锚杆、喷射混凝土柔性支护结构与钢拱架刚性支护结构对围岩稳定的效果；钢拱架能够有效的抑制围岩变形，是一种性能良好的刚性支护结构。通过模拟计算，使用钢拱架支护后围岩力学条件得到明显控制，变形量控制在设计范围之内。说明钢拱架对隧道的围岩大变形具有良好的支护效果。因此，在选择支护措施上要根据围岩类别合理使用，尽量发挥不同支护措施的优势，在较低的成本下保证围岩的稳定性。 </P>
+<P>　　（4）为防止拱底围岩底鼓，应即时将支护结构封闭成环，并施作混凝土仰拱。根据支护结构受力分析，钢筋网喷层混凝土、钢拱架、仰拱内力都较小，有足够的安全度。 </P>
+<P>　　数值计算表明：在洞室开挖后应力场发生调整，围岩向洞室内收敛发生一定的变形，围岩发生适度的变形以释放部分应力，不致支护结构上的应力水平大幅度提高。软质岩体，洞室开挖后即使在各种支护措施条件下围岩都有不同程度的塑性变形出现。在拱顶和底板以张拉性破坏为主，拱腰和墙脚以剪切破坏为主。计算分析表明，锚杆对限制围岩发生大变形效果显著，喷层对限制围岩张性破坏效果明显。随着支护措施的加强，塑性破坏区的范围明显减小；围岩整体上保持稳定。 </P>
+<P>　　参考文献 </P>
+<P>　　[1] Itasca Software Comp. Theory and back ground constitutive model:<BR>&nbsp;theory and implementation[P]. User Manual of FLAC3D 4.0, 2005 </P>
+<P>　　[2] 刘佑荣，唐明辉. 岩体力学[M]. 武汉：中国地质大学出版社，1999 </P>
+<P>　　[3] 刘波，韩彦辉编著 FLAC 原理实例与应用指南[M] 北京：人民交通出版社 2005 </P>
+<P>　　[4] 王钜 白石河2 号隧道围岩分级与稳定性分析[D], [硕士学位</P>
+<P>&nbsp;</P></p> <script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x60, 创建于 09-10-20 */
+google_ad_slot = "4098663344";
+google_ad_width = 468;
+google_ad_height = 60;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<center><embed src='' quality='high' width='480' height='400' align='middle' allowScriptAccess='sameDomain' type='application/x-shockwave-flash'></embed></br></center></td> 
+  </tr> 
+</table></div>
+<div class=text_tag>
+<h5>Tags：<b>盾构隧道</b> &nbsp; 
+</h5><span>责任编辑：jiexi360</span> 
+</div><script>
+document.body.oncopy = function () { setTimeout( function () { var text = clipboardData.getData("text"); if (text) { text = text + "\r\n本篇文章来源于 一起学土木网 转载请以链接形式注明出处 网址："+location.href; clipboardData.setData("text", text); } }, 100 ) }
+</script>
+<div class=xg>
+<li>上一篇教程： <a class='LinkPrevArticle' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2832.html' title='文章标题：盾构隧道衬砌结构内力计算方法的对比浅析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:08:20'>盾构隧道衬砌结构内力计算方法的对比浅析</a></li><li>下一篇教程： <a class='LinkNextArticle' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2834.html' title='文章标题：隧道衬砌按连续介质模型设计时的可靠度分析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:14:12'>隧道衬砌按连续介质模型设计时的可靠度分析</a></li></div>
+<div class=box_xg>
+<div class=title_xg>相关教程列表</div>
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-31 */
+google_ad_slot = "6133111901";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+ </br> <a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2836.html' title='文章标题：公路隧道按收敛一约束模型判别支护
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:23:27' target="_self">公路隧道按收敛一约束模型判别支护</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2835.html' title='文章标题：隧道衬砌按荷载一结构模型
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:21:58' target="_self">隧道衬砌按荷载一结构模型</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2834.html' title='文章标题：隧道衬砌按连续介质模型设计时的可靠度分析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:14:12' target="_self">隧道衬砌按连续介质模型设计时的可靠度分析</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2832.html' title='文章标题：盾构隧道衬砌结构内力计算方法的对比浅析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:08:20' target="_self">盾构隧道衬砌结构内力计算方法的对比浅析</a><br></div>
+<form name=form1 onSubmit="return Check();" action=/yanjiusheng/Comment.asp method=post><script src="/check.asp"></script>
+<div id=plshow><span class=float_right>请文明参与讨论，禁止漫骂攻击。</span> 昵称：<input name='Name' type='text' id='Name' size='10' maxlength='20' value='' />（<a 
+href="/reg/User_Reg.asp" 
+target=_blank><u>注册</u></a>&nbsp;&nbsp;<a 
+href="/user/User_login.asp" 
+target=_blank><u>登录</u></a>）  <input id=Action type=hidden value=Save name=Action> 
+  <input id=ArticleID type=hidden value="2833" name=ArticleID> 
+  <input type=submit value=" 评 论 " name=Submit> 
+<div class=bor><textarea id=Content name=Content rows=5 cols=94></textarea> 
+</div></div></form>
+<div class=pl>
+<div class=pl_title> <span><b><font id="fedcount" name='fedcount'></font> </b><a href="/yanjiusheng/Comment.asp?ArticleID=2833&Action=ShowAll" 
+target=_blank>[ 查看全部 ] </a></span>网友评论</div><span 
+id=fedbk name="fedbk"><script language="javascript" src="/yanjiusheng/Comment.asp?Action=JS&CommentNum=10&ArticleID=2833"></script></span></div></div></div>
+<div class=col2>
+<div class="right_box right_bot">
+<div class=right_title>推荐教程</div>
+<ul>
+  <li>· <a href="/yanjiusheng/xiangmu/201110/yanjiusheng_559.html" 
+  target=_blank>科&nbsp;技&nbsp;项&nbsp;目卵石地层对土压平衡盾构施工…</a></li></ul></div>
+<div class=right_bot>
+<script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+<div class="right_box right_bot">
+<div class=right_title>热门教程</div>
+<ul><li>此栏目下没有热点教程</li>
+  </li></ul></div>
+<div class=right_bot>
+<script type="text/javascript">BAIDU_CLB_fillSlot("137824");</script>
+<script type="text/javascript">
+alimama_pid="mm_12668604_2384035_9857774";
+alimama_titlecolor="0000FF";
+alimama_descolor ="000000";
+alimama_bgcolor="FFFFFF";
+alimama_bordercolor="E6E6E6";
+alimama_linkcolor="008000";
+alimama_bottomcolor="FFFFFF";
+alimama_anglesize="0";
+alimama_bgpic="0";
+alimama_icon="0";
+alimama_sizecode="34";
+alimama_width=250;
+alimama_height=250;
+alimama_type=2;
+</script>
+<script src="http://a.alimama.cn/inf.js" type="text/javascript"></script>
+</div>
+
+<div class=right_bot><script language='javascript' src='/AD/201003/14.js'></script></div></div></div>
+<script language='javascript' src='/AD/201003/15.js'></script>
+<div class=sitemap><a href="/us.html">关于我们</a> - <a 
+href="/contact.html">联系我们</a> - <a 
+href="/ad.html">广告服务</a> - <a 
+href="/link.html">友情链接</a> - <a 
+href="/sitemap.html">网站地图</a> - <a 
+href="/copyright.html">版权声明</a> - <a 
+href="/job.html">人才招聘</a> - <a 
+href="/Admin/Admin_Index.asp" target="blank">广告信息</a> </div>
+<div class=footer>
+<div class=copyright>
+<p>Copyright &copy; 2008 - 2012  <a href="http://www.17xtm.com" target="new"><font face="Verdana, Arial, Helvetica, sans-serif"><b>学土木网</b></font></a>鲁ICP备09011851号-2</br>声明：本站部分内容来自网络，如侵犯您版权，请与本站联系，即行删除。<br>土木工程学习交流QQ群:19215873<script type="text/javascript">
+var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Faffc8ee8d661f7aec32bf19f7efcccdb' type='text/javascript'%3E%3C/script%3E"));
+</script></p></div></div></div>
+</body>
+</html>

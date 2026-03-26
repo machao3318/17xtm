@@ -1,0 +1,308 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>盾构隧道衬砌结构内力计算方法的对比浅析-科研项目-土木研究生-一起学土木网</title>
+<meta http-equiv=Content-Type content="text/html; charset=gb2312">
+<meta name=Keywords content="盾构隧道" />
+<meta name=Description content="" />
+<link href="/skin/chinaz/style.css" type=text/css rel=stylesheet>
+<script src="/skin/chinaz/js.js" type=text/javascript></script>
+<meta content="MSHTML 6.00.2900.5512" name=GENERATOR>
+<script language="JavaScript" type="text/JavaScript">
+   function Check()
+   {  
+    if (document.form1.Name.value=="")
+    {     
+     alert("请输入昵称！");
+     document.form1.Name.focus(); 
+     return false;   
+    }   
+    if (document.form1.Content.value=="")
+    {    
+     alert("请输入评论内容！"); 
+     document.form1.Content.focus(); 
+     return false;   
+    }  
+    return true; 
+   }
+   </script>
+<script language="JavaScript">
+<!--
+//改变图片大小
+function resizepic(thispic)
+{
+  return true;
+}
+//无级缩放图片大小
+function bbimg(o)
+{
+  return true;
+}
+-->
+</script>
+<script src="/JS/prototype.js"></script>
+<script src="/JS/scriptaculous.js"></script>
+<script src="/JS/checklogin.js"></script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/m.js"></script>
+</head>
+
+<body>
+<div class=container>
+<div class="clearfix header">
+<div class=topnav><span style="float:left;">
+  <a href="/sheji/ShowClass.asp?classID=1">论文指导</a>|<a href="/sheji/ShowClass.asp?classID=2">论文范例</a>|<a href="/kaoyan/ShowClass.asp?classID=3">高校导航</a>|<a href="/zige/ShowClass.asp?classID=4">结构师</a>|<a href="/zige/ShowClass.asp?classID=5">建造师</a>|<a href="/kaoyan/ShowClass.asp?classID=6">大家名师</a>|<a href="/benke/ShowClass.asp?classID=7">建筑装饰</a>|<a href="/benke/ShowClass.asp?classID=8">土木外语</a>|<a href="/benke/ShowClass.asp?classID=9">土木力学</a>|<a href="/benke/ShowClass.asp?classID=10">土木专业课</a>|<a href="/benke/ShowClass.asp?classID=11">土木指导</a>|<a href="/yanjiusheng/ShowClass.asp?classID=12">研究方法</a>|<a href="/zige/ShowClass.asp?classID=13">监理师</a>|<a href="/jiuye/ShowClass.asp?classID=14">企业介绍</a>|<a href="/news/ShowClass.asp?classID=15">前沿资讯</a>|<a href="/zige/ShowClass.asp?classID=16">岩土师</a>|<a href="/yanjiusheng/ShowClass.asp?classID=17">科研项目</a>|<a href="/xiazai/ShowClass.asp?classID=18">图纸下载</a>|<a href="/tupian/ShowClass.asp?classID=19">图片资料</a>|<a href="/xiazai/ShowClass.asp?classID=20">论文下载</a>|</span>
+</div>
+<div class=brand>
+<h1 class=site-name>http://www.17xtm.com- 一起学土木网</h1><a class=site-logo title="一起学土木网" 
+href="http://www.17xtm.com" rel=home><img src='/images/logo.gif' width='165' height='60' border='0' /></a> </div>
+<div class=ad-banner><iframe id="baiduSpFrame" border="0" vspace="0" hspace="0" marginWidth="0" marginHeight="0" frameSpacing="0" frameBorder="0" scrolling="no" width="468" height="60" src="http://spcode.baidu.com/spcode/spstyle/style2098.jsp?tn=jiexi360_sp&ctn=0&styleid=2098"></iframe></div>
+<div class=ad-text>
+<!-- 广告位：logo右250*60 -->
+<script type="text/javascript" >BAIDU_CLB_SLOT_ID = "144463";</script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/o.js"></script>
+</div></div>
+<div class=nav>
+<div class=navinner>
+<ul class=navlist>
+   <li><a href="/">首页</a> </li>
+  <li><a id=nav_1 onMouseOver="showMenu('nav_1','subnav1')" 
+  href="/news/">行业动态</a> 
+  <div class="subnav disable" id=subnav1>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/news/ShowClass.asp?ClassID=15">行业资讯</a> | <a href="/news/ShowClass.asp?ClassID=33">考研信息</a> | <a href="/news/ShowClass.asp?ClassID=2">政策法规</a> | <a href="/news/ShowClass.asp?ClassID=2">就业信息</a> </span></p></div></li>
+  <li><a id=nav_2 onMouseOver="showMenu('nav_2','subnav2')" 
+  href="/benke/">本科土木</a> 
+  <div class="subnav disable" id=subnav2>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> | <a href="/benke/ShowClass.asp?ClassID=8">土木外语</a> | <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> |  <a href="/benke/ShowClass.asp?ClassID=9">土木力学</a> | <a href="/benke/ShowClass.asp?ClassID=10">土木专业课</a> | <a href="/benke/ShowClass.asp?ClassID=11">土木指导</a>
+  </span></p></div></li>
+  <li><a id=nav_3 onMouseOver="showMenu('nav_3','subnav3')" 
+  href="/sheji/">毕业设计</a> 
+  <div class="subnav disable" id=subnav3>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/sheji/ShowClass.asp?ClassID=1">论文指导</a> | <a href="/sheji/ShowClass.asp?ClassID=2">论文范例</a> | <a href="/xiazai/ShowClass.asp?ClassID=20">论文下载</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a> | <a href="http://www.jiexi360.cn/sheji.htm">毕业设计</a> | <a href="/">论文检索</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a></span></p></div></li>
+  <li><a id=nav_4 onMouseOver="showMenu('nav_4','subnav4')" 
+  href="/kaoyan/">土木考研</a> 
+  <div class="subnav disable" id=subnav4>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/kaoyan/ShowClass.asp?ClassID=20">高校导航</a> | <a href="/kaoyan/ShowClass.asp?ClassID=22">大家名师</a> | <a href="/xiazai/ShowClass.asp?ClassID=18">图纸下载</a> |  <a href="/tupian/">工程图片</a> | <a href="/kaoyan/ShowClass.asp?ClassID=20">注册考试</a>
+  </span></p></div></li>
+  <li><a id=nav_5 onMouseOver="showMenu('nav_5','subnav5')" 
+  href="/yanjiusheng/">土木研究生</a> 
+  <div class="subnav disable" id=subnav5>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/yanjiusheng/ShowClass.asp?ClassID=18">研究方法</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=19">科研项目</a> | <a href="http://gqm.jiexi360.cn">优秀团队</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=32">医学答案</a> 
+  </span></p></div></li>
+  <li><a id=nav_6 onMouseOver="showMenu('nav_6','subnav6')" 
+  href="/zige/">资格考试</a> 
+  <div class="subnav disable" id=subnav6>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/zige/ShowClass.asp?ClassID=4">结构师</a> | <a href="/zige/ShowClass.asp?ClassID=5">建造师</a> |<a href="/zige/ShowClass.asp?ClassID=13">监理师</a> | <a href="/zige/ShowClass.asp?ClassID=16">岩土师</a> 
+  </span></p></div></li>
+  <li><a id=nav_7 onMouseOver="showMenu('nav_7','subnav7')" 
+  href="/jiuye/">就业信息</a> 
+  <div class="subnav disable" id=subnav7>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/jiuye/ShowClass.asp?ClassID=17">企业介绍</a> | <a href="/jiuye/ShowClass.asp?ClassID=24">理科资料</a> | <a href="/zige/ShowClass.asp?ClassID=25">文科资料</a> | <a href="/zige/ShowClass.asp?ClassID=27">医学资料</a>  
+  </span></p></div></li></ul></div></div>
+<div class="note"><span><a href="/user/user_login.asp"><img src="/skin/chinaz/td_icon.gif" align="absbottom" /> 会员登录</a>  
+  <a href="/reg/User_Reg.asp"><img src="/skin/chinaz/tg_icon.gif" align="absbottom"/> 会员注册</a></span>
+  <b>网站资讯通告:</b><tr>
+                  <td class=showa width=280 background=/Skin/Ocean/Announce_02.jpg>
+                  <MARQUEE onmouseover=this.stop() onmouseout=this.start() scrollAmount=1 scrollDelay=4 width=430 align="left"><p>&nbsp;&nbsp;没有公告</p></MARQUEE></td>
+                </tr>
+
+ </div>
+<div class="clearfix wrap layout-cols2">
+<div class=col1>
+<div id=news>
+<h1>盾构隧道衬砌结构内力计算方法的对比浅析</h1><script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-20 */
+google_ad_slot = "9999042893";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<div class=times>作者：<a href='/ShowAuthor.asp?ChannelID=1004&AuthorName=jiexi360' title='jiexi360'>jiexi360</a>&nbsp;&nbsp;&nbsp;&nbsp;教程来源：<a href='/ShowCopyFrom.asp?ChannelID=1004&SourceName=原创'>原创</a>&nbsp;&nbsp;&nbsp;&nbsp;点击数：<script language='javascript' src='/yanjiusheng/GetHits.asp?ArticleID=2832'></script>&nbsp;&nbsp;&nbsp;&nbsp;更新时间：2010-8-17<a href="javascript:window.open('http://shuqian.qq.com/post?from=3&jumpback=2&noui=1&uri='+encodeURIComponent(document.location.href)+'&title='+encodeURIComponent(document.title),'','width=930,height=570,left=50,top=50,toolbar=no,menubar=no,location=no,scrollbars=yes,status=yes,resizable=yes');void(0)" style="text-decoration:none;color:#155da5;display:block;background:url('http://shuqian.qq.com/img/add.gif') no-repeat 0px 0px;height:23px;width:116px;padding:2px 2px 0px 20px;font-size:12px;">收藏到QQ书签</a></div>
+<div class=content id=textbody>
+<table><tr> 
+    <td height="300" colspan="2" valign="top" id="fontzoom" style="word-break:break-all;Width:fixed"><table border="0" align="left" cellpadding="10" cellspacing="0">
+      <tr>
+        <td><script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+      </tr>
+    </table>
+      <P>盾构隧道衬砌结构内力计算方法的对比浅析<BR>　　　</P>
+<P>　　摘要：简要介绍了盾构衬砌常用的荷载-结构计算方法，并通过算例计算分析，揭示了不同模型简化计算盾构衬砌内力的大小、分布规律，并提出了自己的见解，为以后的设计计算提供了有益的参考和提示。&nbsp; </P>
+<P>　　关键词：盾构衬砌内力计算荷载-结构法 </P>
+<P>　　1 引言 </P>
+<P>　　盾构法隧道的衬砌结构在施工阶段作为隧道施工的支护结构，用于保护开挖面以防止土体变形、坍塌及泥水渗入，并承受盾构推进时千斤顶顶力及其他施工荷载；在隧道竣工后作为永久性支撑结构，并防止泥水渗入，同时支撑衬砌周围的水、土压力以及使用阶段和某些特殊需要的荷载，以满足结构的预期使用要求。 </P>
+<P>　　盾构法隧道的设计内容基本上包括三个阶段：第一阶段为隧道的方案设计，以确定隧道的线路、线形、埋置深度以及隧道的横断面形状和尺寸等；第二阶段为衬砌结构与构造设计，其中包括管片的分类、厚度、分块、接头形式、管片孔洞、螺孔等；第三阶段为管片的内力计算，衬砌断面设计。管片厚度、配筋率、混凝土强度等设计参数的合理与否, 对体现盾构法的优越性、降低工程造价及提高工程经济性影响甚大，其设计的合理性与管片采用的计算模型密切相关。因此，选择合理的管片计算模型至关重要。 </P>
+<P>　　2 盾构衬砌计算方法介绍 </P>
+<P>　　目前关于盾构管片的设计还没有统一的设计计算方法，很多时候是用经验类比的方法进行设计。对于装配式盾构衬砌结构，常采用如图1 所示的计算方法。<BR>&nbsp;<BR>　　2.1 有限单元法 </P>
+<P>　　有限单元法通常是基于地层—结构理论，认为衬砌与地层一起构成受力变形的整体,并可按连续介质力学原理来计算衬砌和周边地层的内力和变形。通常做法是将土体与盾构衬砌联合建模，依靠现代化的ANSYS 等有限元计算软件，可以模拟施工过程中隧道衬砌以及周围土体的受力情况。 </P>
+<P>　　但是此种方法有其缺陷，管节的连接处难以简化和建模，通常采用折减整体衬砌刚度的方法来反应纵横向管节连接的影响。 </P>
+<P>　　2.2 荷载-结构法［1］ </P>
+<P>　　目前,国内外盾构隧道衬砌结构设计主要以荷载—结构计算模式为主。根据计算过程中对管片接头刚度、接头螺栓内力传递和外荷载分布形式的不同力学假定，荷载——结构计算模式又分为惯用法、修正惯用法、多铰圆环法和梁-弹簧模型计算法等四种设计方法。不同设计方法中对管片接头的处理、外荷载作用形式和工程适用范围均存在较大差异，现分别叙述如下。 </P>
+<P>　　2.2.1 惯用法 </P>
+<P>　　惯用法最早提出于1960 年,并在日本得到了广泛应用。惯用法认为由装配式衬砌组成的衬砌圆环，其接缝必须具有一定的刚度，以减小接缝变形量。由于相邻环间错缝拼装，并设置一定数量的纵向螺栓或在环缝上设置凹凸榫槽，使纵缝刚度有了一定的提高。因此圆环可近似地认为是一个均质刚性圆环。在计算过程中不考虑接头所引起的管片环局部刚度降低。惯用法计算过程中假设垂直方向地层抗力为均布荷载，水平方向地层抗力为自衬砌环顶部向左右45～135°分布的均变三角形荷载。 </P>
+<P>　　2.2.2 修正惯用法 </P>
+<P>　　修正惯用法是在惯用法的基础上引入弯曲刚度有效率η和弯矩提高率ζ，以接头刚度的降低代表衬砌环的整环刚度下降，管片环是具有ηEI 刚度的均质圆环。考虑到管片接头存在铰的部分功能，将向相邻管片传递部分弯矩，使得错缝拼装管片间内力进行重分配。 </P>
+<P>接头处内力 Mj=(1-ζ)*M Nj=N </P>
+<P>管片 Ms=(1+ζ)*M Ns=N </P>
+<P>　　式中：ζ—弯矩调整系数；M，N—分别为均质圆环计算弯矩和轴力；Mj ，Nj—分别为调整后的接头弯矩和轴力；Ms ，Ns—分别为调整后管片本体弯矩和轴力； </P>
+<P>　　修正惯用法计算所选用参数η和ζ主要根据实验或经验取定，其计算荷载系统与惯用法相同。通常，0.6≤η≤0.8，0.3≤ζ≤0.5。如果管片没有接头，则为惯用法，此时η=1，ζ=0。 </P>
+<P>　　2.2.3 多铰圆环法 </P>
+<P>　　多铰圆环法是将管片接头假设为铰结构，由于多铰圆环结构自身的不稳定性，只有在隧道周围围岩的围压作用下才能稳定承载，因此该方法主要适用于隧道围岩状况良好且普遍具有弹性抗力条件下的装配式衬砌圆环。结构变形所引起的地基抗力一般根据Winkler 假设进行计算。 </P>
+<P>　　2.2.4 梁-弹簧计算模型法 </P>
+<P>　　梁-弹簧法是考虑错缝接头的拼装效应而采用的方法，是在弹性铰圆环模型基础上考虑错缝拼装效果，采用弹簧来评价环间的抗剪阻力, 可用来解释管片接头的转动和剪切特征，并且还给出了管片纵向接头剪切效应的解析方法（又叫M-K 法）。此模型同时考虑了管片接头刚度、接头位置及错缝拼装效应，是一种较为合理的计算模型。该方法是将管片主截面简化为圆弧梁或者直线梁构架，将管片环向接头模拟成旋转弹簧，将环纵向接头模拟成剪切弹簧，将地基与管片之间的相互作用用地基弹簧来表示的构造模型，将其弹性性能用有限元法进行构架分析, 计算截面内力。 </P>
+<P>　　盾构隧道衬砌结构内力计算方法的对比浅析由于将管片模拟成曲线梁或直线梁，接头用旋转弹簧和剪切弹簧替代，梁-弹簧模型计算法可以对任意一种管片环组装方式和接头位置下的衬砌环、接头螺栓变形和内力进行计算。通过在计算过程中引入抗弯刚度、抗剪刚度等接头力学参数，较好地评价了管片接头所引起的刚度下降以及衬砌环的错缝拼装效应。目前，该设计方法所用各类刚度系数主要通过接头试验或数值计算确定。 </P>
+<P>　　3 盾构衬砌计算实例 </P>
+<P>　　3.1 盾构衬砌计算实例 </P>
+<P>　　某地铁标段盾构区间，隧道在粉土、粘土、中粗砂中通过，穿越地层地质参数如表1 所示。</P>
+<P>由图3 可以看出，惯用法和修正惯用法计算所得衬砌环最大正弯矩出现在衬砌顶部,最小负弯矩出现在衬砌环水平处；受纵向螺栓和邻接环的影响，多铰圆环法和梁-弹簧模型法计算所得衬砌环弯矩最大值和最小值均有所偏移。由表2 可以看出：多铰圆环法所得管片环正负弯矩皆较大，梁-弹簧模型计算法和修正惯用法计算所得管片环正负弯矩次之，而惯用法计算所得管片环弯矩最小。 </P>
+<P>　　分析原因在于，衬砌环整环刚度是影响盾构隧道弯矩的主要因素。外荷载和地质条件相同情况下，较小的整环刚度将引起隧道结构的较大变形，而管片环弯矩相应增大。由不同设计方法中对接头的不同假定可知，修正惯用法受弯矩传递系数ζ的影响，管片承担了邻接接头所传递的弯矩影响而在管片环内出现了比惯用法更大的弯矩。多铰圆环法中由于假设管片接头为可以自由转动的铰而整环刚度最小，所引起的地层变位也就最大，故其弯矩也就最大。梁-弹簧法视管片连接处为弹簧，其刚度比自由转动的铰要大，所以其弯矩比多铰圆环法要小，与修正惯用法差不多。<BR>&nbsp;</P> <script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x60, 创建于 09-10-20 */
+google_ad_slot = "4098663344";
+google_ad_width = 468;
+google_ad_height = 60;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<center><embed src='' quality='high' width='480' height='400' align='middle' allowScriptAccess='sameDomain' type='application/x-shockwave-flash'></embed></br></center></td> 
+  </tr> 
+</table></div>
+<div class=text_tag>
+<h5>Tags：<b>盾构隧道</b> &nbsp; 
+</h5><span>责任编辑：jiexi360</span> 
+</div><script>
+document.body.oncopy = function () { setTimeout( function () { var text = clipboardData.getData("text"); if (text) { text = text + "\r\n本篇文章来源于 一起学土木网 转载请以链接形式注明出处 网址："+location.href; clipboardData.setData("text", text); } }, 100 ) }
+</script>
+<div class=xg>
+<li>上一篇教程： <a class='LinkPrevArticle' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2831.html' title='文章标题：地下工程围岩稳定性分析方法存在的问题与思考
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:06:26'>地下工程围岩稳定性分析方法存在的问题与思考</a></li><li>下一篇教程： <a class='LinkNextArticle' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2833.html' title='文章标题：某隧道不同支护条件下的FLAC3D数值分析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:13:11'>某隧道不同支护条件下的FLAC3D数值分析</a></li></div>
+<div class=box_xg>
+<div class=title_xg>相关教程列表</div>
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-31 */
+google_ad_slot = "6133111901";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+ </br> <a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2836.html' title='文章标题：公路隧道按收敛一约束模型判别支护
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:23:27' target="_self">公路隧道按收敛一约束模型判别支护</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2835.html' title='文章标题：隧道衬砌按荷载一结构模型
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:21:58' target="_self">隧道衬砌按荷载一结构模型</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2834.html' title='文章标题：隧道衬砌按连续介质模型设计时的可靠度分析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:14:12' target="_self">隧道衬砌按连续介质模型设计时的可靠度分析</a><br><a class='LinkArticleCorrelative' href='/yanjiusheng/xiangmu/201008/yanjiusheng_2833.html' title='文章标题：某隧道不同支护条件下的FLAC3D数值分析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：jiexi360
+更新时间：2010-8-17 22:13:11' target="_self">某隧道不同支护条件下的FLAC3D数值分析</a><br></div>
+<form name=form1 onSubmit="return Check();" action=/yanjiusheng/Comment.asp method=post><script src="/check.asp"></script>
+<div id=plshow><span class=float_right>请文明参与讨论，禁止漫骂攻击。</span> 昵称：<input name='Name' type='text' id='Name' size='10' maxlength='20' value='' />（<a 
+href="/reg/User_Reg.asp" 
+target=_blank><u>注册</u></a>&nbsp;&nbsp;<a 
+href="/user/User_login.asp" 
+target=_blank><u>登录</u></a>）  <input id=Action type=hidden value=Save name=Action> 
+  <input id=ArticleID type=hidden value="2832" name=ArticleID> 
+  <input type=submit value=" 评 论 " name=Submit> 
+<div class=bor><textarea id=Content name=Content rows=5 cols=94></textarea> 
+</div></div></form>
+<div class=pl>
+<div class=pl_title> <span><b><font id="fedcount" name='fedcount'></font> </b><a href="/yanjiusheng/Comment.asp?ArticleID=2832&Action=ShowAll" 
+target=_blank>[ 查看全部 ] </a></span>网友评论</div><span 
+id=fedbk name="fedbk"><script language="javascript" src="/yanjiusheng/Comment.asp?Action=JS&CommentNum=10&ArticleID=2832"></script></span></div></div></div>
+<div class=col2>
+<div class="right_box right_bot">
+<div class=right_title>推荐教程</div>
+<ul>
+  <li>· <a href="/yanjiusheng/xiangmu/201110/yanjiusheng_559.html" 
+  target=_blank>科&nbsp;技&nbsp;项&nbsp;目卵石地层对土压平衡盾构施工…</a></li></ul></div>
+<div class=right_bot>
+<script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</div>
+<div class="right_box right_bot">
+<div class=right_title>热门教程</div>
+<ul><li>此栏目下没有热点教程</li>
+  </li></ul></div>
+<div class=right_bot>
+<script type="text/javascript">BAIDU_CLB_fillSlot("137824");</script>
+<script type="text/javascript">
+alimama_pid="mm_12668604_2384035_9857774";
+alimama_titlecolor="0000FF";
+alimama_descolor ="000000";
+alimama_bgcolor="FFFFFF";
+alimama_bordercolor="E6E6E6";
+alimama_linkcolor="008000";
+alimama_bottomcolor="FFFFFF";
+alimama_anglesize="0";
+alimama_bgpic="0";
+alimama_icon="0";
+alimama_sizecode="34";
+alimama_width=250;
+alimama_height=250;
+alimama_type=2;
+</script>
+<script src="http://a.alimama.cn/inf.js" type="text/javascript"></script>
+</div>
+
+<div class=right_bot><script language='javascript' src='/AD/201003/14.js'></script></div></div></div>
+<script language='javascript' src='/AD/201003/15.js'></script>
+<div class=sitemap><a href="/us.html">关于我们</a> - <a 
+href="/contact.html">联系我们</a> - <a 
+href="/ad.html">广告服务</a> - <a 
+href="/link.html">友情链接</a> - <a 
+href="/sitemap.html">网站地图</a> - <a 
+href="/copyright.html">版权声明</a> - <a 
+href="/job.html">人才招聘</a> - <a 
+href="/Admin/Admin_Index.asp" target="blank">广告信息</a> </div>
+<div class=footer>
+<div class=copyright>
+<p>Copyright &copy; 2008 - 2012  <a href="http://www.17xtm.com" target="new"><font face="Verdana, Arial, Helvetica, sans-serif"><b>学土木网</b></font></a>鲁ICP备09011851号-2</br>声明：本站部分内容来自网络，如侵犯您版权，请与本站联系，即行删除。<br>土木工程学习交流QQ群:19215873<script type="text/javascript">
+var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Faffc8ee8d661f7aec32bf19f7efcccdb' type='text/javascript'%3E%3C/script%3E"));
+</script></p></div></div></div>
+</body>
+</html>

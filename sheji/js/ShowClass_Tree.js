@@ -1,0 +1,1 @@
+document.write("<img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/sheji/ShowClass.asp?ClassID=1' title='' target='_top'><b>论文指导</b></a><br><img src='/images/tree_folder3.gif' width='15' height='15' valign='abvmiddle'><a href='/sheji/ShowClass.asp?ClassID=2' title='' target='_top'><b>论文范例</b></a><br>");

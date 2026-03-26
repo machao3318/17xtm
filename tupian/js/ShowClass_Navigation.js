@@ -1,0 +1,1 @@
+document.write("<table border='0' cellpadding='0' cellspacing='2'><tr><td valign='top' nowrap>¡¾<a class='LinkNavigation' href='/tupian/ShowClass.asp?ClassID=19' title='' target='_self'>Í¼Æ¬×ÊÁÏ</a>¡¿</td><td valign='top'></td></tr><tr></tr></table>");

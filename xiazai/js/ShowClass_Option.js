@@ -1,0 +1,1 @@
+document.write("<option value='18'>图纸下载</option><option value='20'>论文下载</option>");

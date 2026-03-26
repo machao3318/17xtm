@@ -1,0 +1,1 @@
+document.write("<li>此栏目下没有新闻</li>");

@@ -1,0 +1,293 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>混凝土剪力墙连梁的设计计算及超筋处理-论文范例-毕业论文-一起学土木网</title>
+<meta http-equiv=Content-Type content="text/html; charset=gb2312">
+<meta name=Keywords content="混凝土" />
+<meta name=Description content="" />
+<link href="/skin/chinaz/style.css" type=text/css rel=stylesheet>
+<script src="/skin/chinaz/js.js" type=text/javascript></script>
+<meta content="MSHTML 6.00.2900.5512" name=GENERATOR>
+<script language="JavaScript" type="text/JavaScript">
+   function Check()
+   {  
+    if (document.form1.Name.value=="")
+    {     
+     alert("请输入昵称！");
+     document.form1.Name.focus(); 
+     return false;   
+    }   
+    if (document.form1.Content.value=="")
+    {    
+     alert("请输入评论内容！"); 
+     document.form1.Content.focus(); 
+     return false;   
+    }  
+    return true; 
+   }
+   </script>
+<script language="JavaScript">
+<!--
+//改变图片大小
+function resizepic(thispic)
+{
+  return true;
+}
+//无级缩放图片大小
+function bbimg(o)
+{
+  return true;
+}
+-->
+</script>
+<script src="/JS/prototype.js"></script>
+<script src="/JS/scriptaculous.js"></script>
+<script src="/JS/checklogin.js"></script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/m.js"></script>
+</head>
+
+<body>
+<div class=container>
+<div class="clearfix header">
+<div class=topnav><span style="float:left;">
+  <a href="/sheji/ShowClass.asp?classID=1">论文指导</a>|<a href="/sheji/ShowClass.asp?classID=2">论文范例</a>|<a href="/kaoyan/ShowClass.asp?classID=3">高校导航</a>|<a href="/zige/ShowClass.asp?classID=4">结构师</a>|<a href="/zige/ShowClass.asp?classID=5">建造师</a>|<a href="/kaoyan/ShowClass.asp?classID=6">大家名师</a>|<a href="/benke/ShowClass.asp?classID=7">建筑装饰</a>|<a href="/benke/ShowClass.asp?classID=8">土木外语</a>|<a href="/benke/ShowClass.asp?classID=9">土木力学</a>|<a href="/benke/ShowClass.asp?classID=10">土木专业课</a>|<a href="/benke/ShowClass.asp?classID=11">土木指导</a>|<a href="/yanjiusheng/ShowClass.asp?classID=12">研究方法</a>|<a href="/zige/ShowClass.asp?classID=13">监理师</a>|<a href="/jiuye/ShowClass.asp?classID=14">企业介绍</a>|<a href="/news/ShowClass.asp?classID=15">前沿资讯</a>|<a href="/zige/ShowClass.asp?classID=16">岩土师</a>|<a href="/yanjiusheng/ShowClass.asp?classID=17">科研项目</a>|<a href="/xiazai/ShowClass.asp?classID=18">图纸下载</a>|<a href="/tupian/ShowClass.asp?classID=19">图片资料</a>|<a href="/xiazai/ShowClass.asp?classID=20">论文下载</a>|</span>
+</div>
+<div class=brand>
+<h1 class=site-name>http://www.17xtm.com- 一起学土木网</h1><a class=site-logo title="一起学土木网" 
+href="http://www.17xtm.com" rel=home><img src='/images/logo.gif' width='165' height='60' border='0' /></a> </div>
+<div class=ad-banner><iframe id="baiduSpFrame" border="0" vspace="0" hspace="0" marginWidth="0" marginHeight="0" frameSpacing="0" frameBorder="0" scrolling="no" width="468" height="60" src="http://spcode.baidu.com/spcode/spstyle/style2098.jsp?tn=jiexi360_sp&ctn=0&styleid=2098"></iframe></div>
+<div class=ad-text>
+<!-- 广告位：logo右250*60 -->
+<script type="text/javascript" >BAIDU_CLB_SLOT_ID = "144463";</script>
+<script type="text/javascript" src="http://cbjs.baidu.com/js/o.js"></script>
+</div></div>
+<div class=nav>
+<div class=navinner>
+<ul class=navlist>
+   <li><a href="/">首页</a> </li>
+  <li><a id=nav_1 onMouseOver="showMenu('nav_1','subnav1')" 
+  href="/news/">行业动态</a> 
+  <div class="subnav disable" id=subnav1>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/news/ShowClass.asp?ClassID=15">行业资讯</a> | <a href="/news/ShowClass.asp?ClassID=33">考研信息</a> | <a href="/news/ShowClass.asp?ClassID=2">政策法规</a> | <a href="/news/ShowClass.asp?ClassID=2">就业信息</a> </span></p></div></li>
+  <li><a id=nav_2 onMouseOver="showMenu('nav_2','subnav2')" 
+  href="/benke/">本科土木</a> 
+  <div class="subnav disable" id=subnav2>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> | <a href="/benke/ShowClass.asp?ClassID=8">土木外语</a> | <a href="/benke/ShowClass.asp?ClassID=7">建筑装饰</a> |  <a href="/benke/ShowClass.asp?ClassID=9">土木力学</a> | <a href="/benke/ShowClass.asp?ClassID=10">土木专业课</a> | <a href="/benke/ShowClass.asp?ClassID=11">土木指导</a>
+  </span></p></div></li>
+  <li><a id=nav_3 onMouseOver="showMenu('nav_3','subnav3')" 
+  href="/sheji/">毕业设计</a> 
+  <div class="subnav disable" id=subnav3>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/sheji/ShowClass.asp?ClassID=1">论文指导</a> | <a href="/sheji/ShowClass.asp?ClassID=2">论文范例</a> | <a href="/xiazai/ShowClass.asp?ClassID=20">论文下载</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a> | <a href="http://www.jiexi360.cn/sheji.htm">毕业设计</a> | <a href="/">论文检索</a> |  <a href="http://www.jiexi360.cn/sheji.htm">论文代写</a></span></p></div></li>
+  <li><a id=nav_4 onMouseOver="showMenu('nav_4','subnav4')" 
+  href="/kaoyan/">土木考研</a> 
+  <div class="subnav disable" id=subnav4>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/kaoyan/ShowClass.asp?ClassID=20">高校导航</a> | <a href="/kaoyan/ShowClass.asp?ClassID=22">大家名师</a> | <a href="/xiazai/ShowClass.asp?ClassID=18">图纸下载</a> |  <a href="/tupian/">工程图片</a> | <a href="/kaoyan/ShowClass.asp?ClassID=20">注册考试</a>
+  </span></p></div></li>
+  <li><a id=nav_5 onMouseOver="showMenu('nav_5','subnav5')" 
+  href="/yanjiusheng/">土木研究生</a> 
+  <div class="subnav disable" id=subnav5>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/yanjiusheng/ShowClass.asp?ClassID=18">研究方法</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=19">科研项目</a> | <a href="http://gqm.jiexi360.cn">优秀团队</a> | <a href="/yanjiusheng/ShowClass.asp?ClassID=32">医学答案</a> 
+  </span></p></div></li>
+  <li><a id=nav_6 onMouseOver="showMenu('nav_6','subnav6')" 
+  href="/zige/">资格考试</a> 
+  <div class="subnav disable" id=subnav6>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/zige/ShowClass.asp?ClassID=4">结构师</a> | <a href="/zige/ShowClass.asp?ClassID=5">建造师</a> |<a href="/zige/ShowClass.asp?ClassID=13">监理师</a> | <a href="/zige/ShowClass.asp?ClassID=16">岩土师</a> 
+  </span></p></div></li>
+  <li><a id=nav_7 onMouseOver="showMenu('nav_7','subnav7')" 
+  href="/jiuye/">就业信息</a> 
+  <div class="subnav disable" id=subnav7>
+  <p class=pointer>.</p>
+  <p><span>
+  <a href="/jiuye/ShowClass.asp?ClassID=17">企业介绍</a> | <a href="/jiuye/ShowClass.asp?ClassID=24">理科资料</a> | <a href="/zige/ShowClass.asp?ClassID=25">文科资料</a> | <a href="/zige/ShowClass.asp?ClassID=27">医学资料</a>  
+  </span></p></div></li></ul></div></div>
+<div class="note"><span><a href="/user/user_login.asp"><img src="/skin/chinaz/td_icon.gif" align="absbottom" /> 会员登录</a>  
+  <a href="/reg/User_Reg.asp"><img src="/skin/chinaz/tg_icon.gif" align="absbottom"/> 会员注册</a></span>
+  <b>网站资讯通告:</b><tr>
+                  <td class=showa width=280 background=/Skin/Ocean/Announce_02.jpg>
+                  <MARQUEE onmouseover=this.stop() onmouseout=this.start() scrollAmount=1 scrollDelay=4 width=430 align="left"><p>&nbsp;&nbsp;没有公告</p></MARQUEE></td>
+                </tr>
+
+ </div>
+<div class="clearfix wrap layout-cols2">
+<div class=col1>
+<div id=news>
+<h1>混凝土剪力墙连梁的设计计算及超筋处理</h1><script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-20 */
+google_ad_slot = "9999042893";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<div class=times>作者：佚名&nbsp;&nbsp;&nbsp;&nbsp;教程来源：本站原创&nbsp;&nbsp;&nbsp;&nbsp;点击数：<script language='javascript' src='/sheji/GetHits.asp?ArticleID=148'></script>&nbsp;&nbsp;&nbsp;&nbsp;更新时间：2011-6-5
+<table><tr><td><a href="javascript:window.open('http://shuqian.qq.com/post?from=3&jumpback=2&noui=1&uri='+encodeURIComponent(document.location.href)+'&title='+encodeURIComponent(document.title),'','width=930,height=570,left=50,top=50,toolbar=no,menubar=no,location=no,scrollbars=yes,status=yes,resizable=yes');void(0)" style="text-decoration:none;color:#155da5;display:block;background:url('http://shuqian.qq.com/img/add.gif') no-repeat 0px 0px;height:23px;width:116px;padding:2px 2px 0px 20px;font-size:12px;">收藏到QQ书签</a></td>
+<td><a href="javascript:void((function(s,d,e){if(/renren\.com/.test(d.location))return;var f='http://share.renren.com/share/buttonshare?link=',u=d.location,l=d.title,p=[e(u),'&title=',e(l)].join('');function%20a(){if(!window.open([f,p].join(''),'xnshare',['toolbar=0,status=0,resizable=1,width=626,height=436,left=',(s.width-626)/2,',top=',(s.height-436)/2].join('')))u.href=[f,p].join('');};if(/Firefox/.test(navigator.userAgent))setTimeout(a,0);else%20a();})(screen,document,encodeURIComponent));" title="分享到人人">分享到人人</a></td>
+</tr></table></div>
+<div class=content id=textbody>
+<table><tr> 
+    <td height="300" colspan="2" valign="top" id="fontzoom" style="word-break:break-all;Width:fixed"><table border="0" align="left" cellpadding="10" cellspacing="0">
+      <tr>
+        <td><script type="text/javascript"><!--
+google_ad_client = "pub-0215533293904699";
+/* 250x250, 创建于 09-12-18 */
+google_ad_slot = "5757299363";
+google_ad_width = 250;
+google_ad_height = 250;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+</td>
+      </tr>
+    </table>
+      <P align=left>混凝土剪力墙连梁的设计计算及超筋处理</P>
+<P align=left>剪力墙结构、框架-剪力墙结构中连梁及框筒结构中的裙梁一般较易出现超筋现象，应采取适当的处理方法。本文讨论的是在结构体系合理的情况下，当某些剪力墙连梁仍然超筋时，设计如何根据混凝土高规第7.2.25条的相关规定，进行适当地处理的方法。<BR>1 对连梁的计算处理方法<BR>1.1 连梁调幅处理（计算结果①）<BR>抗震设计剪力墙中连梁的弯矩和剪力可进行塑性调幅，以降低其剪力设计值。但在结构计算中已对连梁进行了刚度折减，其调幅范围应限制或不再调幅。当部分连梁降低弯矩设计值后，其余部位的连梁和墙肢的弯矩应相应加大。一般情况下，经全部调幅（包括计算中连梁刚度折减和对计算结果的后期调幅）后的弯矩设计值不宜小于调幅前（完全弹性）的0.8倍（6，7度）和0.5倍（8，9度）。<BR>注意：1）本调整方法考虑连梁端部的塑性内力重分布，对跨高比较大的连梁效果比较好，而对跨高比较小的连梁效果较差；2）经本次调整，仍可确保连梁对承受竖向荷载无明显影响。<BR>1.2 连梁的铰接处理（计算结果②）<BR>当连梁的破坏对承受竖向荷载无明显影响（即连梁不作为次梁的支承梁）时，可假定该连梁在大震下破坏，对剪力墙按独立墙肢进行第二次多遇地震作用下的结构内力分析。实际计算时，为减小结构计算工作量，可将连梁按两端铰接梁计算。<BR>注意：1）事实上，通过采取恰当的构造措施可确保连梁对剪力墙的约束不完全丧失，避免出现“独立墙肢”。采用铰接处理就是考虑了大震时连梁对剪力墙仍能保持一定的约束作用。2）本次调整的连梁为其破坏对承受竖向荷载无明显影响的连梁，即该连梁不作为次梁或主梁的支承梁。3）应注意到本次计算为“第二次”，是对剪力墙进行包络设计的重要步骤之一。4）实际操作中，经常会出现将某根超筋连梁进行铰接处理后，引起其他位置原来不超筋的连梁超筋。<BR>1.3 对超筋连梁的计算处理（计算结果③）<BR>对采用上述1.2的方法对连梁进行计算处理（计算结果②）后，结构的侧向位移不能满足规范要求，即层间位移角已不符合混凝土高规表4.6.3要求，且确无其他手段加大结构的侧向刚度时；或者采用1.2的方法调整效果不好（即多次调整都不能杜绝上述情况4）的出现）时，可在计算中考虑地震作用下连梁对墙实际存在的约束作用（既没有按真实截面弹性方法计算的那么大，也不是完全铰接，而是具有一定转动约束的塑性铰），即在结构分析中采取降低连梁计算截面（但施工图的实际截面仍采用原有连梁截面尺寸）的方法。其计算控制目标是：连梁的计算剪力V3小于连梁实际截面所能承担的最大剪力[V1]（按混凝土高规第7.2.23条计算）即可。注意此时程序可能仍然判断为超筋（V3&gt;[V3]），但其判断不真实，因为其实际截面尺寸大于计算截面尺寸，连梁所能承担的最大剪力还是[V1]。<BR>注意：1）本次调整中的连梁为其梁破坏对承受竖向荷载无明显影响的连梁，即本连梁不作为次梁或主梁的支承梁。2）本调整方法不宜作为首选方法，仅适用于上述的特殊情况。3）本次调整计算也属于“第二次”，是对剪力墙进行包络设计的重要步骤之一。<BR>2 连梁计算处理后的分析及相应的配筋设计<BR>2.1 情况一：连梁调幅处理（计算结果①）后，计算结果满足规范要求。<BR>剪力墙配筋：直接按计算结果①配筋。<BR>连梁配筋：按计算结果①配筋。<BR>2.2 情况二：对连梁进行计算处理后（计算结果②），当结构位移仍能满足规范要求，即层间弹性位移角符合混凝土高规表4.6.3要求时。<BR>剪力墙配筋：应进行包络设计，配筋取计算结果①，②的较大值（一般情况下，连梁铰接处理后，墙的计算结果较大），以保证墙肢的安全。<BR>连梁配筋：按计算结果②配筋，同时应采取措施确保计算中的连梁与剪力墙的真正“铰接”。<BR>2.3 情况三：对连梁进行计算处理后（计算结果②），当结构的侧向位移不能满足规范要求，且确无其他手段加大结构侧向刚度时，降低连梁截面进行计算（计<BR>1<BR>算结果③）。<BR>剪力墙配筋：应进行包络设计，配筋取计算结果①，③的较大值。<BR>连梁配筋：取实际截面，即计算结果①的截面，按连梁所能承受的最大剪力[V1]及相应弯矩M3计算配筋，此时连梁仍能满足强剪弱弯的要求。之所以可以这样处理，是因为当连梁承受的实际弯矩达到M3后，连梁端部达到最大弯矩承载力，形成塑性铰后连梁变形加大而弯矩不再增加，因此剪力仍能保持为V3，不会超筋。注意：当模拟连梁的计算截面取值过小（从计算结果中表现为V3小于[V1]过多）时，常出现纵向钢筋的折算值不满足最小配筋率要求，此时应适当加大至满足最小配筋率要求。<BR>3 实际纵向钢筋配置时可采用的简化方法<BR>可根据实际连梁与计算连梁有效高度的比值，对计算的连梁纵向钢筋面积（计算结果③）进行调整（应同时满足最小配筋率要求）。<BR>需要说明的是，有文献提出按混凝土高规式（7.2.22-1）反算连梁梁端弯矩的方法（简称反算法），笔者认为反算法存在以下问题：1）反算法假定连梁两端弯矩相等，但当连梁两端墙肢截面刚度差异较大时，此假定误差也大，反算结果是否合理值得商榷；2）采用反算法，补充计算工作量大，作为一种近似计算方法，实用意义不大。<BR>2<BR>4 按连梁能承受的最大剪力配置箍筋的公式推导<BR>根据连梁的截面要求（混凝土高规第7.2.23条）可以推算出连梁所能承受的最大剪力[V1]，以此作为连梁的抗剪承载力设计值，可求出连梁的箍筋面积。<BR>4.1 非抗震设计时<BR>按混凝土高规式(7.2.23-1)右式与式(7.2.24-1)右式相等：0.25＝0.70cbhfsAhfbhf/sv0yv0t+，得bfsffAyvtcsv)7.025.0(&#8722;= （1）<BR>当连梁箍筋间距s=100mm时，非抗震设计的连梁最大箍筋面积可以查表1直接得到。<BR>4.2 抗震设计时<BR>跨高比大于2.5时，按混凝土高规式(7.2.23-2)右式与式(7.2.24-2)右式相等：<BR>0.20＝0.42，得0cbhfsAhfbhf/sv0yv0t+bfsffAyvtcsv)42.020.0(&#8722;= （2）<BR>跨高比不大于2.5时，按混凝土高规式(7.2.23-3)右式与式(7.2.24-3)右式相等：<BR>0.15＝0.38，得0cbhfsAhfbhfv/9.0sv0y0t+bfsffAyvtcsv)42.017.0(&#8722;= （3）<BR>当连梁箍筋间距s=100mm时，抗震设计的连梁最大箍筋面积可以查表2直接得到。<BR>非抗震设计的连梁最大箍筋面积（mm2） 表1<BR>非抗震设计<BR>梁宽</P>
+<P align=left>注：表中数据针对HPB235级钢筋；当采用HRB335级、HRB400级钢筋时，表中数值乘以0.7，0.583。下表同。<BR>抗震设计的连梁最大箍筋面积（mm2） 表2<BR>跨高比大于2.5时<BR>跨高比不大于2.5时<BR>梁宽</P>
+<P align=left>5 情况三的算例说明<BR>某连梁截面为250×600，计算跨度为1400mm，一级抗震等级，C30混凝土，纵筋为HRB400，箍筋为HPB235。该连梁所能承担的最大剪力（按混凝土高规第7.2.23条计算，也可从电算结果的超筋信息中直接读取）[V1]= 303kN，计算结果①V1=400kN&gt;[V1]，需调整计算，过程见表3。<BR>连梁超筋调整计算及配筋要点 表3<BR>步骤<BR>计算截面<BR>b×h<BR>计算剪力<BR>V（kN）<BR>允许剪力<BR>[V]（kN）<BR>计算判别<BR>计算弯矩<BR>M(kN.m)<BR>计算纵筋<BR>（mm2）<BR>实际截面<BR>b×h<BR>实际箍筋<BR>（mm2）<BR>实际纵筋<BR>（mm2）<BR>1<BR>250×600<BR>400&gt;303<BR>需调整<BR>350<BR>2122<BR>2<BR>250×450<BR>280&lt;303<BR>303<BR>计算结束<BR>200<BR>1682<BR>250×600<BR>217(查表2)<BR>Max[1682×(450-35)/(600-35)，0.545%×250×600]=1235</P> <script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x60, 创建于 09-10-20 */
+google_ad_slot = "4098663344";
+google_ad_width = 468;
+google_ad_height = 60;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+<center></center></td> 
+  </tr> 
+</table></div>
+<div class=text_tag>
+<h5>Tags：<b>混凝土</b> &nbsp; 
+</h5><span>责任编辑：admin</span> 
+</div><script>
+document.body.oncopy = function () { setTimeout( function () { var text = clipboardData.getData("text"); if (text) { text = text + "\r\n本篇文章来源于 一起学土木网 转载请以链接形式注明出处 网址："+location.href; clipboardData.setData("text", text); } }, 100 ) }
+</script>
+<div class=xg>
+<li>上一篇教程： <a class='LinkPrevArticle' href='/sheji/liwen/201106/sheji_145.html' title='文章标题：浅谈施工组织设计编制及其经济技术分析
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-5 19:23:07'>浅谈施工组织设计编制及其经济技术分析</a></li><li>下一篇教程： <a class='LinkNextArticle' href='/sheji/liwen/201106/sheji_149.html' title='文章标题：改进优质高效的建筑施工工艺，节省人力节约能源
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-5 19:44:25'>改进优质高效的建筑施工工艺，节省人力节约能源</a></li></div>
+<div class=box_xg>
+<div class=title_xg>相关教程列表</div>
+<script type="text/javascript"><!--
+google_ad_client = "ca-pub-0215533293904699";
+/* 468x15, 创建于 09-10-31 */
+google_ad_slot = "6133111901";
+google_ad_width = 468;
+google_ad_height = 15;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script>
+ </br> <a class='LinkArticleCorrelative' href='/sheji/zhidao/201106/sheji_271.html' title='文章标题：隧道不良地质地段施工方案、方法及措施
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-23 15:32:09' target="_self">隧道不良地质地段施工方案、方法及措施</a><br><a class='LinkArticleCorrelative' href='/sheji/zhidao/201106/sheji_270.html' title='文章标题：高性能混凝土施工工艺措施
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-23 15:28:50' target="_self">高性能混凝土施工工艺措施</a><br><a class='LinkArticleCorrelative' href='/sheji/zhidao/201106/sheji_153.html' title='文章标题：钢筋混凝土结构组毕业设计具体要求
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-6 17:41:46' target="_self">钢筋混凝土结构组毕业设计具体要求</a><br><a class='LinkArticleCorrelative' href='/sheji/liwen/201106/sheji_150.html' title='文章标题：建筑工程流水作业施工工序
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-5 19:51:00' target="_self">建筑工程流水作业施工工序</a><br><a class='LinkArticleCorrelative' href='/sheji/liwen/201106/sheji_149.html' title='文章标题：改进优质高效的建筑施工工艺，节省人力节约能源
+作&nbsp;&nbsp;&nbsp;&nbsp;者：佚名
+更新时间：2011-6-5 19:44:25' target="_self">改进优质高效的建筑施工工艺，节省人力节约能源</a><br></div>
+<form name=form1 onSubmit="return Check();" action=/sheji/Comment.asp method=post><script src="/check.asp"></script>
+<div id=plshow><span class=float_right>请文明参与讨论，禁止漫骂攻击。</span> 昵称：<input name='Name' type='text' id='Name' size='10' maxlength='20' value='' />（<a 
+href="/reg/User_Reg.asp" 
+target=_blank><u>注册</u></a>&nbsp;&nbsp;<a 
+href="/user/User_login.asp" 
+target=_blank><u>登录</u></a>）  <input id=Action type=hidden value=Save name=Action> 
+  <input id=ArticleID type=hidden value="148" name=ArticleID> 
+  <input type=submit value=" 评 论 " name=Submit> 
+<div class=bor><textarea id=Content name=Content rows=5 cols=94></textarea> 
+</div></div></form>
+<div class=pl>
+<div class=pl_title> <span><b><font id="fedcount" name='fedcount'></font> </b><a href="/sheji/Comment.asp?ArticleID=148&Action=ShowAll" 
+target=_blank>[ 查看全部 ] </a></span>网友评论</div><span 
+id=fedbk name="fedbk"><script language="javascript" src="/sheji/Comment.asp?Action=JS&CommentNum=10&ArticleID=148"></script></span></div></div></div>
+<div class=col2>
+<div class="right_box right_bot">
+<div class=right_title>推荐教程</div>
+<ul>
+  <li>· <a href="/sheji/liwen/201107/sheji_333.html" 
+  target=_blank>建筑工程卫生间施工</a>  <li>· <a href="/sheji/liwen/201107/sheji_313.html" 
+  target=_blank>工程技术资料管理与技术计划</a>  <li>· <a href="/sheji/liwen/201107/sheji_311.html" 
+  target=_blank>建筑工程施工降低工程成本节约资源与优…</a>  <li>· <a href="/sheji/liwen/201106/sheji_201.html" 
+  target=_blank>毕业设计结构设计说明书</a>  <li>· <a href="/sheji/liwen/201105/sheji_132.html" 
+  target=_blank>土木工程毕业设计答辩稿</a>  <li>· <a href="/sheji/liwen/201104/sheji_127.html" 
+  target=_blank>毕业设计项目工程施工组织设计</a>  <li>· <a href="/sheji/liwen/201010/sheji_2990.html" 
+  target=_blank>浅议岩土工程勘察施工中存在的问题及解…</a>  <li>· <a href="/sheji/liwen/201010/sheji_2951.html" 
+  target=_blank>TDR测试系统及其在岩土工程中的应用</a>  <li>· <a href="/sheji/liwen/201008/sheji_2875.html" 
+  target=_blank>不同密度的粗粒土三轴试验研究</a>  <li>· <a href="/sheji/liwen/201008/sheji_2869.html" 
+  target=_blank>杭州软粘土修正剑桥模型参数的分析</a></li></ul></div>
+<div class=right_bot>
+<script type="text/javascript"> 
+alimama_pid="mm_12668604_2384035_9857774"; 
+alimama_titlecolor="0000FF"; 
+alimama_descolor ="000000"; 
+alimama_bgcolor="FFFFFF"; 
+alimama_bordercolor="E6E6E6"; 
+alimama_linkcolor="008000"; 
+alimama_bottomcolor="FFFFFF"; 
+alimama_anglesize="0"; 
+alimama_bgpic="0"; 
+alimama_icon="0"; 
+alimama_sizecode="34"; 
+alimama_width=250; 
+alimama_height=250; 
+alimama_type=2; 
+</script> 
+<script src="http://a.alimama.cn/inf.js" type="text/javascript"> 
+</script>
+</div>
+<div class="right_box right_bot">
+<div class=right_title>热门教程</div>
+<ul>  <li>· <a href="/sheji/liwen/201104/sheji_127.html" 
+  target=_blank>毕业设计项目工程施工组织设计</a>  <li>· <a href="/sheji/liwen/201106/sheji_216.html" 
+  target=_blank>大楼落地式扣件钢管脚手架计算书</a>  <li>· <a href="/sheji/liwen/201106/sheji_215.html" 
+  target=_blank>脚手架施工应急预案及监测方案</a>  <li>· <a href="/sheji/liwen/201107/sheji_296.html" 
+  target=_blank>钢筋工程专项施工方案</a>  <li>· <a href="/sheji/liwen/201107/sheji_326.html" 
+  target=_blank>施工组织设计结语及参考文献</a>  <li>· <a href="/sheji/liwen/201105/sheji_133.html" 
+  target=_blank>土木工程毕业设计开题报告范例</a>  <li>· <a href="/sheji/liwen/201103/sheji_38.html" 
+  target=_blank>论软土地基压缩模量Es的定值问题</a>
+  </li></ul></div>
+<div class=right_bot>
+<script type="text/javascript">BAIDU_CLB_fillSlot("137824");</script>
+</div>
+
+<div class=right_bot><script language='javascript' src='/AD/201003/14.js'></script></div></div></div>
+<script language='javascript' src='/AD/201003/15.js'></script>
+<div class=sitemap><a href="/us.html">关于我们</a> - <a 
+href="/contact.html">联系我们</a> - <a 
+href="/ad.html">广告服务</a> - <a 
+href="/link.html">友情链接</a> - <a 
+href="/sitemap.html">网站地图</a> - <a 
+href="/copyright.html">版权声明</a> - <a 
+href="/job.html">人才招聘</a> - <a 
+href="/Admin/Admin_Index.asp" target="blank">广告信息</a> </div>
+<div class=footer>
+<div class=copyright>
+<p>Copyright &copy; 2008 - 2012  <a href="http://www.17xtm.com" target="new"><font face="Verdana, Arial, Helvetica, sans-serif"><b>学土木网</b></font></a>鲁ICP备09011851号-2</br>声明：本站部分内容来自网络，如侵犯您版权，请与本站联系，即行删除。<br>土木工程学习交流QQ群:19215873<script type="text/javascript">
+var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
+document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Faffc8ee8d661f7aec32bf19f7efcccdb' type='text/javascript'%3E%3C/script%3E"));
+</script></p></div></div></div>
+</body>
+</html>
